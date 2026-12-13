@@ -264,6 +264,10 @@ textarea{width:100%;min-height:120px}
 .grk>div{display:flex;align-items:center;gap:12px;padding:12px 14px;border-top:1px solid var(--ln)}.grk>div:first-child{border-top:0}.grk .me{background:color-mix(in srgb,var(--lime) 22%,transparent)}
 .grk .pts{font-size:1.3rem;color:var(--ac)}
 
+.sp-tt{direction:ltr;display:flex;flex-direction:column;align-items:center;gap:6px;font-weight:700;color:#fff}
+.sp-tt span{opacity:0;transform:translateY(12px)}
+.sp-tt span:first-child{font-size:clamp(1.25rem,6vw,1.7rem);letter-spacing:.16em;animation:spu .6s 1.15s ease-out forwards}
+.sp-tt span:last-child{font-size:clamp(1rem,4.6vw,1.3rem);letter-spacing:.42em;padding:0 0 8px .42em;color:#bfe6ff;background:linear-gradient(#7cc8ff,#7cc8ff) no-repeat 50% 100%/0 3px;animation:spu .6s 1.4s ease-out forwards,spl .6s 1.9s ease-out forwards}
 /* splash */
 #splash{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;background:radial-gradient(120% 90% at 50% 38%,#123a7a 0%,#0a2350 45%,#050f24 100%);color:#fff;overflow:hidden;cursor:pointer;transition:opacity .55s ease,transform .55s ease}
 #splash.out{opacity:0;transform:scale(1.06);pointer-events:none}
@@ -291,7 +295,7 @@ textarea{width:100%;min-height:120px}
 @keyframes spg{to{opacity:1}}
 @media (prefers-reduced-motion:reduce){#splash *{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important}.sp-ring,.sp-bolt{stroke-dashoffset:0}}
 </style>
-<div id="splash" role="img" aria-label="مشغّل النقل سعيد الغامدي">
+<div id="splash" role="img" aria-label="Network Operator Transmission">
 <div class="sp-glow"></div>
 <svg class="sp-em" viewBox="0 0 200 200" aria-hidden="true">
 <defs><radialGradient id="spc" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#16407f"/><stop offset="1" stop-color="#0b2a5b"/></radialGradient>
@@ -303,7 +307,7 @@ textarea{width:100%;min-height:120px}
 <g class="sp-dots"><circle cx="100" cy="26" r="3"/><circle cx="174" cy="100" r="3"/><circle cx="100" cy="174" r="3"/><circle cx="26" cy="100" r="3"/></g>
 <path class="sp-bolt" d="M110 46 72 108h26l-10 46 40-64h-26l8-44z"/>
 </svg>
-<div class="sp-tx"><div class="sp-t1">مشغّل النقل</div><div class="sp-t2"><span>سعيد الغامدي</span></div><div class="sp-t3">Network Operator Transmission</div></div>
+<div class="sp-tx"><div class="sp-tt"><span>NETWORK OPERATOR</span><span>TRANSMISSION</span></div></div>
 </div>
 <script>(function(){var s=document.getElementById('splash');if(!s)return;var k=null;try{k=sessionStorage.getItem('nwo_sp')}catch(e){}if(k){s.parentNode.removeChild(s);return}try{sessionStorage.setItem('nwo_sp','1')}catch(e){}var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;function go(){if(!s.parentNode||s.classList.contains('out'))return;s.classList.add('out');setTimeout(function(){if(s.parentNode)s.parentNode.removeChild(s)},600)}setTimeout(go,rm?1500:3000);s.addEventListener('click',go)})();</script>
 <div id="app">
