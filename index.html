@@ -1,5 +1,5 @@
-<!doctype html><html lang="ar"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}</style><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#00463c"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NWO Study"></head><body><title>NWO Study App</title>
-<meta name="claude:search" content="A modern mobile study app for the NWO transmission network operation courses 201 to 204. It has lesson summaries, review exercises with answers that can be corrected, lesson quizzes, full course exams, a wrong-answers review, personal notes, progress rings and a library to open or download the four full PDF textbooks. Arabic interface with a deep green and lime look and a bottom tab bar like a phone app.">
+<!doctype html><html lang="ar"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}</style><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b2a5b"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NWO Study"></head><body><title>NWO Study App</title>
+<meta name="claude:search" content="A modern mobile study app for the NWO transmission network operation courses 201 to 204. It has lesson summaries, review exercises with answers that can be corrected, lesson quizzes, full course exams, a wrong-answers review, personal notes, progress rings and a library to open or download the four full PDF textbooks. Arabic interface with a deep blue look and a bottom tab bar like a phone app.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
@@ -8,12 +8,12 @@
 /* VOICE everyday study tool for transmission network operators
    IDEA a grid control-room handbook: deep grid green panels, lime signal marks, coral for faults
    PICTURE progress rings (overall + per course) on the home hero; the question card in quizzes
-   COLOUR white / deep green-black ground, grid green #00745f, lime #c8f05a, coral #ff6f59
+   COLOUR white / deep green-black ground, grid green #1d5fd1, lime #7cc8ff, coral #ff6f59
    TYPE IBM Plex Sans Arabic for Arabic and English
    LAYOUT phone: app bar, content, 5-tab bottom bar; desktop: right sidebar + reading column */
-:root{--bg:#ffffff;--sf:#f1f5f2;--sf2:#e5ede8;--ln:#d3e0d9;--ink:#0e1a16;--mu:#56695f;--ac:#00745f;--ac2:#005847;--acI:#ffffff;--lime:#c8f05a;--hero:#00463c;--heroI:#effbe0;--ok:#138a52;--okb:#e2f5ea;--no:#d6453a;--nob:#fde8e5;--warn:#a86b00;--sh:0 1px 2px rgba(8,40,30,.06),0 8px 24px rgba(8,40,30,.06);--fs:16px;--tabh:64px;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#061c18;--sf:#0b2924;--sf2:#11352e;--ln:#1c4a40;--ink:#e8f6ef;--mu:#9bbcb0;--ac:#4fd1a5;--ac2:#7fe3c0;--acI:#03231c;--lime:#d4f57a;--hero:#0a3b32;--heroI:#effbe0;--ok:#55d68f;--okb:#0f3b28;--no:#ff7a66;--nob:#3d1914;--warn:#f0c060;--sh:none;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#061c18;--sf:#0b2924;--sf2:#11352e;--ln:#1c4a40;--ink:#e8f6ef;--mu:#9bbcb0;--ac:#4fd1a5;--ac2:#7fe3c0;--acI:#03231c;--lime:#d4f57a;--hero:#0a3b32;--heroI:#effbe0;--ok:#55d68f;--okb:#0f3b28;--no:#ff7a66;--nob:#3d1914;--warn:#f0c060;--sh:none;color-scheme:dark}
+:root{--bg:#ffffff;--sf:#f1f5fb;--sf2:#e3ebf7;--ln:#d0dcee;--ink:#0b1526;--mu:#55637a;--ac:#1d5fd1;--ac2:#154ba8;--acI:#ffffff;--lime:#7cc8ff;--hero:#0b2a5b;--heroI:#eaf3ff;--ok:#138a52;--okb:#e2f5ea;--no:#d6453a;--nob:#fde8e5;--warn:#a86b00;--sh:0 1px 2px rgba(8,24,52,.07),0 8px 24px rgba(8,24,52,.07);--fs:16px;--tabh:64px;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#060f1f;--sf:#0b1a33;--sf2:#102446;--ln:#1c3561;--ink:#e8f0fc;--mu:#9fb2cf;--ac:#5aa2ff;--ac2:#8fc2ff;--acI:#03122b;--lime:#8fd3ff;--hero:#0c2a5a;--heroI:#eaf3ff;--ok:#55d68f;--okb:#0f3b28;--no:#ff7a66;--nob:#3d1914;--warn:#f0c060;--sh:none;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#060f1f;--sf:#0b1a33;--sf2:#102446;--ln:#1c3561;--ink:#e8f0fc;--mu:#9fb2cf;--ac:#5aa2ff;--ac2:#8fc2ff;--acI:#03122b;--lime:#8fd3ff;--hero:#0c2a5a;--heroI:#eaf3ff;--ok:#55d68f;--okb:#0f3b28;--no:#ff7a66;--nob:#3d1914;--warn:#f0c060;--sh:none;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{font-size:var(--fs);background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;overflow-x:clip;-webkit-tap-highlight-color:transparent}
@@ -29,7 +29,7 @@ p,li,h1,h2,h3,summary{unicode-bidi:plaintext}
 #hd{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--ln);padding:calc(8px + env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) 8px max(12px,env(safe-area-inset-left,0px))}
 .hrow{display:flex;align-items:center;gap:6px;max-width:1040px;margin:0 auto}
 .logo{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);flex:none;padding-inline-end:6px}
-.logo svg{width:38px;height:38px;flex:none;filter:drop-shadow(0 2px 6px rgba(0,70,60,.25))}
+.logo svg{width:38px;height:38px;flex:none;filter:drop-shadow(0 2px 6px rgba(10,40,90,.25))}
 .logo span{display:flex;flex-direction:column;line-height:1}
 .logo b{font-family:"Aref Ruqaa","Noto Naskh Arabic",serif;font-size:1.42rem;font-weight:700;color:var(--ink);letter-spacing:0;padding-bottom:3px;background:linear-gradient(var(--lime),var(--lime)) no-repeat 0 100%/100% 3px}
 .logo small{font-size:.62rem;color:var(--mu);margin-top:4px;direction:ltr;text-align:right}
@@ -55,7 +55,7 @@ p,li,h1,h2,h3,summary{unicode-bidi:plaintext}
 #tabs a{height:var(--tabh);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:var(--mu);text-decoration:none;font-size:.72rem;font-weight:500}
 #tabs a span{display:grid;place-items:center;width:52px;height:30px;border-radius:99px;transition:background .2s}
 #tabs a.on{color:var(--ink)}
-#tabs a.on span{background:var(--lime);color:#0e1a16}
+#tabs a.on span{background:var(--lime);color:#0b1526}
 /* building blocks */
 h1{font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.15;letter-spacing:-.01em;margin:.2em 0 .3em}
 h2{font-size:1.2rem;margin:1.4em 0 .6em}
@@ -66,7 +66,7 @@ h3{font-size:1.02rem;margin:1.1em 0 .4em}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:14px;border:1px solid var(--ln);background:var(--bg);color:var(--ink);font-weight:500;cursor:pointer;text-decoration:none;font-size:.95rem}
 .btn.p{background:var(--ac);border-color:var(--ac);color:var(--acI);font-weight:700}
-.btn.l{background:var(--lime);border-color:var(--lime);color:#0e1a16;font-weight:700}
+.btn.l{background:var(--lime);border-color:var(--lime);color:#0b1526;font-weight:700}
 .btn.g{background:transparent;border-color:transparent;color:var(--ac)}
 .btn:active,.ib:active{transform:scale(.97)}
 .btn:disabled{opacity:.45;cursor:default}
@@ -89,13 +89,19 @@ h3{font-size:1.02rem;margin:1.1em 0 .4em}
 .stat span{font-size:.78rem}
 @media(max-width:520px){.hero{grid-template-columns:1fr;justify-items:start}}
 .cont{display:flex;gap:14px;align-items:center}
-.cont .code{font-weight:700;font-size:1.3rem;background:var(--lime);color:#0e1a16;border-radius:14px;padding:10px 12px;white-space:nowrap}
+.cont .code{font-weight:700;font-size:1.3rem;background:var(--lime);color:#0b1526;border-radius:14px;padding:10px 12px;white-space:nowrap}
 .qa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .qa a{display:flex;flex-direction:column;gap:8px;padding:14px;border-radius:18px;background:var(--sf);border:1px solid var(--ln);color:var(--ink);text-decoration:none;font-weight:500;font-size:.9rem}
 .qa a svg{color:var(--ac)}
 .qa a small{color:var(--mu);font-weight:400}
 .cc{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink)}
 /* lists */
+.chd{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin:18px 0 10px;padding:12px 14px;border-radius:18px;background:var(--sf);border:1px solid var(--ln);-webkit-tap-highlight-color:transparent}
+.chd:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.chl{display:flex;flex-direction:column;gap:2px}
+.chv{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--hero);color:var(--lime);transition:transform .25s}
+.csec.open .chv{transform:rotate(180deg)}
+.csec:not(.open) .ls{display:none}
 .ls{border-radius:20px;border:1px solid var(--ln);overflow:hidden;background:var(--sf)}
 .ls a{display:flex;align-items:center;gap:12px;padding:13px 14px;color:var(--ink);text-decoration:none;border-top:1px solid var(--ln)}
 .ls a:first-child{border-top:0}
@@ -190,7 +196,7 @@ textarea{width:100%;min-height:120px}
 <aside id="sb"></aside>
 <div id="shell">
 <header id="hd"><div class="hrow">
-<a class="logo" href="#home" aria-label="سعيد الغامدي — الرئيسية"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#00463c"/><circle cx="20" cy="20" r="14" fill="none" stroke="#2f7d68" stroke-width="3"/><path d="M20 6a14 14 0 0 1 13.2 18.6" fill="none" stroke="#c8f05a" stroke-width="3" stroke-linecap="round"/><path d="M21.5 10.5 14.5 21.5h5l-1.5 8 7.5-11.5h-5l1.5-7.5z" fill="#fff"/></svg><span><b>سعيد الغامدي</b><small>NWO Study</small></span></a>
+<a class="logo" href="#home" aria-label="سعيد الغامدي — الرئيسية"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#0b2a5b"/><circle cx="20" cy="20" r="14" fill="none" stroke="#2f5fa8" stroke-width="3"/><path d="M20 6a14 14 0 0 1 13.2 18.6" fill="none" stroke="#7cc8ff" stroke-width="3" stroke-linecap="round"/><path d="M21.5 10.5 14.5 21.5h5l-1.5 8 7.5-11.5h-5l1.5-7.5z" fill="#fff"/></svg><span><b>سعيد الغامدي</b><small>NWO Study</small></span></a>
 <button class="ib" id="back" data-act="back" aria-label="رجوع" hidden><svg class="i" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
 <div id="ttl">NWO</div>
 <button class="ib" data-act="search" aria-label="بحث"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
@@ -223,7 +229,7 @@ const ic=(n,s)=>`<svg class="i" viewBox="0 0 24 24"${s?` style="width:${s}px;hei
 /* ---------- storage + cloud sync ---------- */
 const SYNC=['nwo_st','nwo_nt','nwo_qz','nwo_ov2','nwo_wr'];
 const G=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(x){return d}};
-const S=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(x){}if(SYNC.includes(k))cloudQueue()};
+let OPN=null;const S=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(x){}if(SYNC.includes(k))cloudQueue()};
 let AR=G('nwo_ar',false),TR=G('nwo_tr',{}),OV=G('nwo_ov2',{}),ST=G('nwo_st',{}),NT=G('nwo_nt',{}),QZ=G('nwo_qz',{}),WR=G('nwo_wr',{}),FS=G('nwo_fs',16),TH=G('nwo_th','auto'),LAST=G('nwo_last',null);
 function applyOV(){ALL.forEach(l=>l.qs.forEach((q,i)=>{if(!q._o)q._o={ans:q.ans};Object.assign(q,q._o,{ed:false});const o=OV[l.id+'#'+i];if(o)Object.assign(q,{ans:o.ans,ed:true})}))}
 applyOV();
@@ -271,7 +277,7 @@ function settings(){return`<h2>الإعدادات</h2><div class="card"><div cla
 let deferredInstall=null;addEventListener('beforeinstallprompt',ev=>{ev.preventDefault();deferredInstall=ev;const b=$('#inst');if(b)b.hidden=false});
 function installCard(){if(!PWA)return'';if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)return'';const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);return`<div class="card" style="margin-bottom:14px"><b>ثبّت التطبيق على جوالك</b><p class="mu" style="margin:6px 0 10px">${ios?'في Safari: زر المشاركة ثم «إضافة إلى الشاشة الرئيسية» وفعّل «فتح كتطبيق ويب».':'في Chrome: القائمة ⋮ ثم «تثبيت التطبيق».'}</p><button class="btn p" id="inst" data-act="install" ${deferredInstall?'':'hidden'}>تثبيت الآن</button></div>`}
 /* ---------- courses ---------- */
-function courses(focus){setHead('الدروس',null);let h='';D.forEach(c=>{const p=pct(c.lessons);h+=`<section id="c-${c.id}"><div class="row" style="justify-content:space-between;margin:22px 0 10px"><h2 style="margin:0">${c.id}</h2><span class="mu">${p}% · ${c.lessons.filter(l=>ST[l.id]==='done').length}/${c.lessons.length}</span></div><div class="bar" style="margin-bottom:12px"><i style="width:${p}%"></i></div><div class="ls">`+c.lessons.map(l=>`<a href="#${lh(l.id)}"><span class="badge ${ST[l.id]==='done'?'done':''}">${l.code}</span><span class="lt">${e(l.title)}</span>${QZ[l.id]?`<span class="chip ${QZ[l.id].pct>=70?'ok':'no'}">${QZ[l.id].pct}%</span>`:stOf(l.id)==='in'?'<span class="chip in">جارٍ</span>':''}</a>`).join('')+'</div></section>'});
+function courses(focus){if(!OPN)OPN=G('nwo_opn',{});if(focus)D.forEach(c=>OPN[c.id]=false);setHead('الدروس',null);let h='';D.forEach(c=>{const p=pct(c.lessons);const op=focus?focus===c.id:!!OPN[c.id];if(focus)OPN[c.id]=op;h+=`<section id="c-${c.id}" class="csec${op?' open':''}"><button class="chd" data-act="tgc" data-v="${c.id}" aria-expanded="${op}"><span class="chl"><h2 style="margin:0">${c.id}</h2><span class="mu">${c.lessons.length} دروس · ${p}% · ${c.lessons.filter(l=>ST[l.id]==='done').length}/${c.lessons.length}</span></span><span class="chv" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="bar" style="margin:0 0 12px"><i style="width:${p}%"></i></div><div class="ls">`+c.lessons.map(l=>`<a href="#${lh(l.id)}"><span class="badge ${ST[l.id]==='done'?'done':''}">${l.code}</span><span class="lt">${e(l.title)}</span>${QZ[l.id]?`<span class="chip ${QZ[l.id].pct>=70?'ok':'no'}">${QZ[l.id].pct}%</span>`:stOf(l.id)==='in'?'<span class="chip in">جارٍ</span>':''}</a>`).join('')+'</div></section>'});
 $('#main').innerHTML=h;if(focus){const el=$('#c-'+focus);if(el)el.scrollIntoView({block:'start'})}}
 /* ---------- lesson ---------- */
 let cur=null,TAB='sum';
@@ -358,6 +364,7 @@ if(act==='back'){location.hash=d.to||'#home'}
 else if(act==='search'){const s=$('#sbar');s.hidden=!s.hidden;if(!s.hidden)$('#q').focus();else{$('#q').value='';route()}}
 else if(act==='ar'){AR=!AR;S('nwo_ar',AR);if(cur)lesson(cur,TAB);else route();toast(AR?'الترجمة العربية مفعّلة':'الترجمة متوقفة')}
 else if(act==='theme'){const n=TH==='dark'?'light':TH==='light'?'auto':'dark';setTheme(n);toast({auto:'المظهر: تلقائي',light:'المظهر: فاتح',dark:'المظهر: داكن'}[n])}
+else if(act==='tgc'){const sec=$('#c-'+d.v),o=!sec.classList.contains('open');sec.classList.toggle('open',o);b.setAttribute('aria-expanded',o);OPN[d.v]=o;S('nwo_opn',OPN)}
 else if(act==='th'){setTheme(d.v);home()}
 else if(act==='fs'){FS=Math.min(22,Math.max(13,FS+(+d.v)));S('nwo_fs',FS);applyFS();home()}
 else if(act==='st'){ST[cur]=d.v;S('nwo_st',ST);lesson(cur,TAB);if(d.v==='done')toast('أحسنت! الدرس مكتمل')}
