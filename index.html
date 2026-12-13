@@ -191,6 +191,62 @@ textarea{width:100%;min-height:120px}
 .empty{text-align:center;padding:40px 16px;color:var(--mu)}
 .toast{position:fixed;left:50%;bottom:calc(var(--tabh) + 20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;font-size:.9rem;z-index:60;direction:rtl}
 @media (prefers-reduced-motion:no-preference){.fade{animation:fd .25s ease-out}@keyframes fd{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
+
+/* tools */
+.tl{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tl a{display:flex;flex-direction:column;gap:6px;padding:14px;border-radius:20px;background:var(--sf);border:1px solid var(--ln);color:var(--ink);text-decoration:none;min-height:128px}
+.tl a b{font-size:.98rem}.tl a small{color:var(--mu);font-size:.78rem;line-height:1.4}
+.tli{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:var(--hero);color:var(--lime);margin-bottom:4px}
+.inp{width:100%;font:inherit;font-size:16px;padding:11px 14px;border-radius:12px;border:1px solid var(--ln);background:var(--bg);color:var(--ink)}
+.inp:focus{outline:2px solid var(--ac);outline-offset:0}
+.btn.no{background:var(--nob);border-color:var(--nob);color:var(--no);font-weight:700}
+.boxes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:12px;text-align:center}
+.boxes div{background:var(--bg);border:1px solid var(--ln);border-radius:12px;padding:8px 2px}
+.boxes b{display:block;font-size:1.1rem;color:var(--ac)}.boxes span{font-size:.66rem;color:var(--mu)}
+.fcard{min-height:240px;border-radius:24px;padding:22px 20px;background:var(--sf);border:1px solid var(--ln);box-shadow:var(--sh);display:flex;flex-direction:column;justify-content:center}
+.fcard.flip{background:var(--hero);color:var(--heroI);border-color:var(--hero)}
+.fcard .qt{font-size:1.12rem;font-weight:600;margin:0 0 10px}
+.fco{padding-left:22px;margin:6px 0 0;color:var(--mu)}.fco li{margin:4px 0}
+.fcard.flip .mu{color:color-mix(in srgb,var(--heroI) 70%,transparent)}
+.fcb{border-top:1px dashed color-mix(in srgb,var(--heroI) 35%,transparent);margin-top:12px;padding-top:12px}
+.fca{font-size:1.15rem;font-weight:700;color:var(--lime)}.fca .k{opacity:.8}
+.fcard.flip .mt td{border-color:color-mix(in srgb,var(--heroI) 25%,transparent)}
+.fcbtn{display:grid;grid-template-columns:1fr 1fr;margin-top:14px}
+.gls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}
+.gl{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:12px 14px}
+.gl b{color:var(--ac);font-size:1.02rem}.gl p{margin:6px 0 0;font-size:.92rem}
+.qr{margin:10px 0;padding:0}.qr summary{display:flex;gap:10px;align-items:center;padding:14px;cursor:pointer;list-style:none}
+.qr summary::-webkit-details-marker{display:none}.qr>div,.qr>a{margin:0 16px}.qr>a{margin-bottom:10px}
+.qr h4{margin:12px 0 4px;color:var(--ac);font-size:.92rem}.qr ul{margin:0;padding-left:18px;font-size:.92rem}.qr li{margin:5px 0}
+.simd{margin:14px 0;padding:0;list-style:none;counter-reset:s}
+.simd li{counter-increment:s;position:relative;padding:10px 14px 10px 14px;padding-inline-start:52px;margin:8px 0;border-radius:14px;background:var(--okb);border:1px solid color-mix(in srgb,var(--ok) 35%,transparent)}
+.simd li::before{content:counter(s);position:absolute;inset-inline-start:12px;top:10px;width:28px;height:28px;border-radius:9px;background:var(--ok);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.simd small{display:block;color:var(--mu);font-size:.8rem;margin-top:2px}
+.simp{display:flex;flex-direction:column;gap:8px}.simp .op{text-align:start}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}.shake{animation:shk .25s 2}
+.swr{margin-top:10px;display:grid;gap:4px}.swr b{color:var(--ac)}
+.gd{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px}
+.gd>div{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center;background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:10px 12px}
+.gd i{grid-row:span 2;width:30px;height:30px;border-radius:9px;border:1px solid var(--ln)}
+.gd span{font-size:.85rem;color:var(--mu)}
+.sw-r{background:#e0352b}.sw-g{background:#1e9e55}.sw-y{background:#f2c418}.sw-b{background:#2f7fe0}.sw-o{background:#f08a1c}.sw-p{background:#f39ac7}.sw-w{background:#fff}.sw-k{background:var(--hero)}
+.sw-rw{background:repeating-linear-gradient(45deg,#e0352b 0 6px,#fff 6px 12px)}.sw-ky{background:repeating-linear-gradient(45deg,#111 0 6px,#f2c418 6px 12px)}
+.cal{margin:12px 0}.cal h3{margin:0 0 10px}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin-top:10px}
+.fld{display:flex;flex-direction:column;gap:4px;font-size:.85rem;color:var(--mu)}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,120px),1fr));gap:8px;margin:12px 0 4px}
+.out div{background:var(--hero);color:var(--heroI);border-radius:14px;padding:10px 12px;display:flex;flex-direction:column}
+.out span{font-size:.75rem;opacity:.8}.out b{color:var(--lime);font-size:1.15rem;direction:ltr;text-align:right}.out small{opacity:.7;direction:ltr;text-align:right}
+.sts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px}
+.sts div{background:var(--hero);color:var(--heroI);border-radius:18px;padding:14px}.sts b{display:block;font-size:1.6rem;color:var(--lime);line-height:1.1}.sts span{font-size:.8rem}
+.days{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px}
+.days i{aspect-ratio:1;border-radius:8px;background:var(--sf2);display:grid;place-items:center;font-style:normal;font-size:.68rem;color:var(--mu)}
+.days i.on{background:var(--ac);color:var(--acI);font-weight:700}
+.kv{display:grid;grid-template-columns:1fr auto;gap:6px 10px;margin:10px 0;font-size:.9rem}.kv span{color:var(--mu)}
+.strk{display:inline-flex;align-items:center;gap:4px;font-size:.78rem;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--lime);color:#0b1526}
+.nudge{display:flex;gap:12px;align-items:center;margin-top:12px;text-decoration:none;color:var(--ink);border-color:color-mix(in srgb,var(--ac) 45%,var(--ln))}.nudge svg{color:var(--ac)}
+.big-ex{background:var(--hero);color:var(--heroI);border-color:var(--hero)}.big-ex .mu{color:color-mix(in srgb,var(--heroI) 75%,transparent)}
+.qa{grid-template-columns:repeat(3,minmax(0,1fr))}
 </style>
 <div id="app">
 <aside id="sb"></aside>
@@ -210,7 +266,7 @@ textarea{width:100%;min-height:120px}
 <a href="#courses" data-t="courses"><span><svg class="i" viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 21V5M8 7h7"/></svg></span>الدروس</a>
 <a href="#quiz" data-t="quiz"><span><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg></span>الاختبارات</a>
 <a href="#library" data-t="library"><span><svg class="i" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>المكتبة</a>
-<a href="#notes" data-t="notes"><span><svg class="i" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg></span>ملاحظاتي</a>
+<a href="#tools" data-t="tools"><span><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></span>الأدوات</a>
 </nav>
 </div>
 <script src="nwo201.js"></script>
@@ -263,14 +319,14 @@ function toast(m){const t=document.createElement('div');t.className='toast';t.te
 function setHead(title,back){$('#ttl').textContent=title;$('#back').hidden=!back;$('#back').dataset.to=back||''}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 /* ---------- sidebar (desktop) ---------- */
-function side(cur){let h=`<div class="brand">${ic('bolt',26)} NWO Study</div><a href="#home">الرئيسية</a><a href="#courses">كل الدروس</a><a href="#quiz">الاختبارات</a><a href="#library">المكتبة — ملفات PDF</a><a href="#notes">ملاحظاتي</a>`;
+function side(cur){let h=`<div class="brand">${ic('bolt',26)} NWO Study</div><a href="#home">الرئيسية</a><a href="#courses">كل الدروس</a><a href="#quiz">الاختبارات</a><a href="#library">المكتبة — ملفات PDF</a><a href="#tools">الأدوات</a><a href="#fc">بطاقات المراجعة</a><a href="#gl">قاموس المصطلحات</a><a href="#sim">محاكي التحويل</a><a href="#stats">إحصائياتي</a><a href="#notes">ملاحظاتي</a>`;
 D.forEach(c=>{h+=`<h4><span>${c.id}</span><span>${pct(c.lessons)}%</span></h4>`;c.lessons.forEach(l=>h+=`<a class="${l.id===cur?'cur':''}" href="#${lh(l.id)}"><span class="badge ${ST[l.id]==='done'?'done':''}" style="min-width:40px;padding:3px 6px">${l.code}</span><span class="lt">${e(l.title)}</span></a>`)});$('#sb').innerHTML=h}
 /* ---------- home ---------- */
 function home(){setHead('الرئيسية',null);const tot=pct(ALL),dn=ALL.filter(l=>ST[l.id]==='done').length,qk=Object.keys(QZ).filter(k=>L[k]),avg=qk.length?Math.round(qk.reduce((a,k)=>a+QZ[k].pct,0)/qk.length):0,wr=Object.keys(WR).length;
 const nx=(LAST&&L[LAST])||ALL.find(l=>ST[l.id]!=='done')||ALL[0];
-let h=`<section class="hero fade"><div>${ring(tot,132,13,'var(--lime)','rgba(255,255,255,.14)',null,'#fff')}</div><div style="position:relative;z-index:1"><div class="mu">NWO201–NWO204 · 42 درس</div><h1>تقدّمك في الدورة</h1><div class="stats"><div class="stat"><b>${dn}/${ALL.length}</b><span>دروس مكتملة</span></div><div class="stat"><b>${qk.length}</b><span>اختبارات منجزة</span></div><div class="stat"><b>${qk.length?avg+'%':'—'}</b><span>متوسط الدرجات</span></div><div class="stat"><b>${wr}</b><span>أسئلة للمراجعة</span></div></div></div></section>`;
+let h=`<section class="hero fade"><div>${ring(tot,132,13,'var(--lime)','rgba(255,255,255,.14)',null,'#fff')}</div><div style="position:relative;z-index:1"><div class="row"><span class="mu">NWO201–NWO204 · 42 درس</span>${streak()?`<span class="strk">${ic('flame',16)} ${skT(streak())}</span>`:''}</div><h1>تقدّمك في الدورة</h1><div class="stats"><div class="stat"><b>${dn}/${ALL.length}</b><span>دروس مكتملة</span></div><div class="stat"><b>${qk.length}</b><span>اختبارات منجزة</span></div><div class="stat"><b>${qk.length?avg+'%':'—'}</b><span>متوسط الدرجات</span></div><div class="stat"><b>${wr}</b><span>أسئلة للمراجعة</span></div></div></div></section>`;
 if(nx)h+=`<h2>${LAST&&L[LAST]?'تابع من حيث وقفت':'ابدأ من هنا'}</h2><a class="card cont" style="text-decoration:none;color:inherit" href="#${lh(nx.id)}"><span class="cont code">${nx.code}</span><span style="flex:1"><span class="mu">${nx.course}</span><br><b class="en" style="display:block">${e(nx.title)}</b></span>${ic('play')}</a>`;
-h+=`<div class="qa" style="margin-top:12px"><a href="#quiz">${ic('exam')}اختبار شامل<small>لكل كورس</small></a><a href="#review">${ic('redo')}مراجعة أخطائي<small>${wr} سؤال</small></a><a href="#library">${ic('lib')}المكتبة<small>4 كتب PDF</small></a></div>`;
+h+=`<div class="qa" style="margin-top:12px"><a href="#quiz">${ic('exam')}اختبار شامل<small>لكل كورس</small></a><a href="#review">${ic('redo')}مراجعة أخطائي<small>${wr} سؤال</small></a><a href="#library">${ic('lib')}المكتبة<small>4 كتب PDF</small></a><a href="#fc">${ic('cards')}البطاقات<small>${fcDue('ALL')} مستحقة</small></a><a href="#sim">${ic('sw')}محاكي التحويل<small>${SIMS.length} سيناريو</small></a><a href="#tools">${ic('list')}كل الأدوات<small>11 أداة</small></a></div>${DAYS.length&&!DAYS.includes(TODAY())?`<a class="card nudge" href="#fc">${ic('flame',22)}<span><b>ما ذاكرت اليوم</b><br><span class="mu">${streak()?`حافظ على سلسلتك (${skT(streak())})`:'ابدأ سلسلة جديدة'} — 10 بطاقات تكفي</span></span></a>`:''}`;
 h+=`<h2>الكورسات</h2><div class="grid">`+D.map(c=>{const p=pct(c.lessons),n=c.lessons.find(l=>ST[l.id]!=='done')||c.lessons[0];return`<a class="card cc" href="#courses-${c.id}">${ring(p,64,7,'var(--ac)','var(--sf2)')}<span style="flex:1"><b style="font-size:1.1rem">${c.id}</b><br><span class="mu">${c.lessons.length} دروس · ${c.lessons.reduce((a,l)=>a+nQ(l),0)} سؤال</span><br><span class="mu">التالي: ${n.code}</span></span></a>`}).join('')+'</div>';
 h+=settings();if(installCard())h=installCard()+h;$('#main').innerHTML=h;paintSync()}
 function settings(){return`<h2>الإعدادات</h2><div class="card"><div class="set"><span>المظهر</span><div class="seg">${[['auto','تلقائي'],['light','فاتح'],['dark','داكن']].map(([v,t])=>`<button data-act="th" data-v="${v}" class="${TH===v?'on':''}">${t}</button>`).join('')}</div></div><div class="set"><span>حجم الخط <span class="mu">${FS}px</span></span><div class="seg"><button data-act="fs" data-v="-1">A−</button><button data-act="fs" data-v="1">A+</button></div></div><div class="set"><span>ترجمة المحتوى للعربي<br><span class="mu">تحتاج إنترنت</span></span><div class="seg"><button data-act="ar" class="${AR?'on':''}">${AR?'مفعّلة':'إيقاف'}</button></div></div><div class="set"><span>حفظ التقدّم<br><span id="sync" class="sync"></span></span><span></span></div><div class="set"><span>تصفير التقدّم</span><a class="btn" href="#reset">تصفير</a></div></div>`}
@@ -281,7 +337,7 @@ function courses(focus){if(!OPN)OPN=G('nwo_opn',{});if(focus)D.forEach(c=>OPN[c.
 $('#main').innerHTML=h;if(focus){const el=$('#c-'+focus);if(el)el.scrollIntoView({block:'start'})}}
 /* ---------- lesson ---------- */
 let cur=null,TAB='sum';
-function lesson(id,tab){const l=L[id];if(!l)return home();if(cur!==id)TAB=tab||'sum';cur=id;LAST=id;S('nwo_last',id);if(!ST[id]){ST[id]='in';S('nwo_st',ST)}
+function lesson(id,tab){const l=L[id];if(!l)return home();if(cur!==id)TAB=tab||'sum';cur=id;LAST=id;S('nwo_last',id);markDay();if(!ST[id]){ST[id]='in';S('nwo_st',ST)}
 setHead(`${l.course} · الدرس ${l.code}`,'#courses-'+l.course);const gq=nQ(l),k=ALL.indexOf(l),f=pdfOf(l.course);
 let h=`<section class="lhero fade"><div class="row"><span class="chip">${l.course}</span><span class="chip">صفحات ${l.pages[0]}–${l.pages[1]}</span><span class="chip">${gq} سؤال</span>${QZ[id]?`<span class="chip ${QZ[id].pct>=70?'ok':'no'}">آخر نتيجة ${QZ[id].pct}%</span>`:''}</div><h1 class="en">${e(l.title)}</h1><div class="row"><div class="seg">${[['','لم يبدأ'],['in','قيد الدراسة'],['done','مكتمل']].map(([v,t])=>`<button data-act="st" data-v="${v}" class="${(ST[id]||'')===v?'on':''}">${t}</button>`).join('')}</div>${PWA&&f?`<a class="btn g" href="${f.file}#page=${l.pages[0]}" target="_blank" rel="noopener">${ic('open',18)} افتح في الكتاب</a>`:''}</div></section>`;
 h+=`<nav id="ltabs">${[['sum','الملخص'],['ex','التمارين'],['qz','الاختبار'],['fig','الصور ('+l.figs.length+')'],['nt','ملاحظاتي']].map(([v,t])=>`<button data-act="tab" data-v="${v}" class="${TAB===v?'on':''}">${t}</button>`).join('')}</nav><div id="tabc"></div>`;
@@ -317,15 +373,15 @@ function afterEd(lid,i,p){const q=L[lid].qs[i];if(p==='a'){const el=$('#res'+i);
 let Z=null;
 function startQuiz(key,title,items,back){if(!items.length){toast('لا توجد أسئلة');return}Z={key,title,items,i:0,ok:0,bad:0,wrong:[],last:null,back};const box=$('#qz');if(!box||key.startsWith('exam')||key==='review'){location.hash='#run';return}zq()}
 function zq(){const z=Z,box=$('#qz');if(!box)return;const it=z.items[z.i];z.last=null;
-if(!it){const t=z.ok+z.bad,p=t?Math.round(z.ok*100/t):0;QZ[z.key]={score:z.ok,total:t,pct:p,date:new Date().toLocaleDateString('en-CA')};S('nwo_qz',QZ);
-box.innerHTML=`<div class="qz res fade">${ring(p,140,12,p>=70?'var(--ok)':'var(--no)','var(--sf2)')}<h2 style="margin:.5em 0 .2em">${p>=90?'ممتاز!':p>=70?'أحسنت':p>=50?'قريب، راجع الأخطاء':'تحتاج مراجعة'}</h2><p class="mu">${e(z.title)} · صح ${z.ok} · خطأ ${z.bad} من ${t}</p><div class="row" style="justify-content:center"><button class="btn p" data-act="retry">${ic('redo',18)} أعد الاختبار</button>${z.wrong.length?`<button class="btn l" data-act="retryWrong">أعد الأسئلة الخاطئة (${z.wrong.length})</button>`:''}${z.back?`<a class="btn" href="${z.back}">رجوع</a>`:''}</div>${z.wrong.length?`<div class="wl"><h3>الأسئلة اللي غلطت فيها</h3>${z.wrong.map(([lid,i])=>{const l=L[lid],q=l.qs[i];return`<div class="q"><div class="qh"><span class="chip">${l.course} ${l.code}</span><span class="chip">${qType(q)}</span></div><div class="en">${q.t==='match'?'<p class="qt">Match (A) with (B)</p>':`<p class="qt tx">${e(q.q)}</p>`}${aBody(q)}</div></div>`}).join('')}</div>`:''}</div>`;applyAR(box);return}
-const [lid,qi]=it,l=L[lid],q=l.qs[qi];
-let h=`<div class="qz fade"><div class="qtop"><span class="chip">سؤال ${z.i+1} من ${z.items.length}</span>${z.key===lid?'':`<span class="chip">${l.course} ${l.code}</span>`}<span class="chip ok">${z.ok} ✓</span></div><div class="bar" style="margin-bottom:14px"><i style="width:${Math.round(z.i*100/z.items.length)}%"></i></div><div class="en">`;
+if(!it){z.over=true;markDay();const t=z.ok+z.bad,p=t?Math.round(z.ok*100/t):0;if(!z.ch){QZ[z.key]={score:z.ok,total:t,pct:p,date:new Date().toLocaleDateString('en-CA')};S('nwo_qz',QZ)}
+box.innerHTML=`<div class="qz res fade">${ring(p,140,12,p>=70?'var(--ok)':'var(--no)','var(--sf2)')}<h2 style="margin:.5em 0 .2em">${p>=90?'ممتاز!':p>=70?'أحسنت':p>=50?'قريب، راجع الأخطاء':'تحتاج مراجعة'}</h2><p class="mu">${e(z.title)} · صح ${z.ok} · خطأ ${z.bad} من ${t}</p>${z.timeout?`<p><span class="chip no">انتهى الوقت · ${z.timeout} سؤال بدون إجابة</span></p>`:''}${z.ch?`<button class="btn l" data-act="chshare" style="margin-bottom:10px">${ic('users',18)} أرسل التحدي لزميلك</button>`:''}<div class="row" style="justify-content:center"><button class="btn p" data-act="retry">${ic('redo',18)} أعد الاختبار</button>${z.wrong.length?`<button class="btn l" data-act="retryWrong">أعد الأسئلة الخاطئة (${z.wrong.length})</button>`:''}${z.back?`<a class="btn" href="${z.back}">رجوع</a>`:''}</div>${z.wrong.length?`<div class="wl"><h3>الأسئلة اللي غلطت فيها</h3>${z.wrong.map(([lid,i])=>{const l=L[lid],q=l.qs[i];return`<div class="q"><div class="qh"><span class="chip">${l.course} ${l.code}</span><span class="chip">${qType(q)}</span></div><div class="en">${q.t==='match'?'<p class="qt">Match (A) with (B)</p>':`<p class="qt tx">${e(q.q)}</p>`}${aBody(q)}</div></div>`}).join('')}</div>`:''}</div>`;applyAR(box);return}
+const [lid,qi]=it,l=L[lid],q=l.qs[qi];markDay();
+let h=`<div class="qz fade"><div class="qtop"><span class="chip">سؤال ${z.i+1} من ${z.items.length}</span>${z.key===lid?'':`<span class="chip">${l.course} ${l.code}</span>`}<span class="chip ok">${z.ok} ✓</span>${z.dl?'<span class="chip in" id="tmr"></span>':''}</div><div class="bar" style="margin-bottom:14px"><i style="width:${Math.round(z.i*100/z.items.length)}%"></i></div><div class="en">`;
 if(q.t==='match')h+=`<p class="qt">Match (A) with (B)</p><ol type="A" style="padding-left:22px;font-size:.92rem">${q.B.map(b=>`<li>${e(b)}</li>`).join('')}</ol>`+q.A.map((a,j)=>`<div class="mr"><span>${j+1}. ${e(a)}</span><select id="m${j}"><option value="-1">—</option>${q.B.map((b,k)=>`<option value="${k}">${AL[k]}</option>`).join('')}</select></div>`).join('')+`</div><button class="btn p" data-act="check" style="margin-top:12px;width:100%">تحقق</button>`;
 else{h+=`<p class="qt tx" style="font-size:1.05rem">${e(q.q)}</p>`;if(q.t==='mcq')h+=q.o.map((o,k)=>`<button class="op" data-act="ans" data-v="${k}"><span class="k">${al(k)}</span><span class="tx">${e(o)}</span></button>`).join('')+'</div>';
 else if(q.t==='tf')h+=`<button class="op" data-act="ans" data-v="true"><span class="k">T</span><span>True — صح</span></button><button class="op" data-act="ans" data-v="false"><span class="k">F</span><span>False — خطأ</span></button></div>`;
 else h+=`<textarea id="fi" style="min-height:80px" placeholder="اكتب إجابتك…"></textarea></div><button class="btn p" data-act="check" style="margin-top:10px;width:100%">تحقق</button>`}
-box.innerHTML=h+'<div id="fb"></div></div>';applyAR(box)}
+box.innerHTML=h+'<div id="fb"></div></div>';applyAR(box);tick()}
 function grade(q,v){if(q.t==='mcq'||q.t==='tf')return v===q.ans;if(q.t==='fill'){const u=new Set((String(v).toLowerCase().match(/[a-z0-9]+/g)||[])),a=((q.ans||'').toLowerCase().match(/[a-z0-9]+/g)||[]);return a.length>0&&a.filter(w=>u.has(w)).length/a.length>=.6}
 let n=0,t=0;q.A.forEach((a,j)=>{if(q.ans[j]<0)return;t++;if(v[j]===q.ans[j])n++});return t>0&&n===t}
 function zc(v){const z=Z;if(!z||z.last)return;const [lid,qi]=z.items[z.i],q=L[lid].qs[qi];
@@ -336,11 +392,11 @@ document.querySelectorAll('#qz button.op').forEach(b=>{const bv=b.dataset.v==='t
 const fb=$('#fb');fb.innerHTML=`<div class="fb ${ok?'ok':'no'} fade"><div class="big">${ok?'إجابة صحيحة ✓':'إجابة خاطئة ✗'}</div>${q.t==='match'||q.t==='fill'||!ok?`<p class="mu" style="margin:6px 0">الإجابة الصحيحة:</p><div class="en">${q.t==='match'?matchTable(q):q.t==='fill'?`<div class="fa">${e(q.ans)}</div>`:q.t==='tf'?`<b>${q.ans?'True — صح':'False — خطأ'}</b>`:`<b>${al(q.ans)}) <span class="tx">${e(q.o[q.ans])}</span></b>`}</div>`:''}${q.note&&!q.ed?`<div class="note">${e(q.note)}</div>`:''}${edForm(l,q,qi,'q')}</div><button class="btn p" data-act="next" style="margin-top:12px;width:100%">${z.i+1<z.items.length?'السؤال التالي ←':'عرض النتيجة'}</button>`;
 if(keepOpen){const d=fb.querySelector('.ed');if(d)d.open=true}applyAR(fb);if(!keepOpen)fb.scrollIntoView({behavior:'smooth',block:'nearest'})}
 function runView(){if(!Z)return quizC();setHead(Z.title,Z.back||'#quiz');$('#main').innerHTML='<div id="qz"></div>';zq()}
-function examItems(c){const its=[];D.find(x=>x.id===c).lessons.forEach(l=>l.qs.forEach((q,i)=>{if(isQ(q))its.push([l.id,i])}));return shuffle(its).slice(0,25)}
+function examItems(c){const its=[];(c==='ALL'?ALL:D.find(x=>x.id===c).lessons).forEach(l=>l.qs.forEach((q,i)=>{if(isQ(q))its.push([l.id,i])}));return shuffle(its).slice(0,c==='ALL'?40:25)}
 function wrItems(){return Object.keys(WR).map(k=>{const [lid,i]=k.split('#');return[lid,+i]}).filter(([lid,i])=>L[lid]&&L[lid].qs[i])}
 /* ---------- quiz center ---------- */
 function quizC(){setHead('الاختبارات',null);const wr=wrItems().length;
-let h=`<h1>الاختبارات</h1><p class="mu">اختبار شامل يختار 25 سؤال عشوائي من كل دروس الكورس.</p><div class="grid">`+D.map(c=>{const r=QZ['exam-'+c.id];return`<div class="card"><div class="cc">${ring(r?r.pct:0,58,6,'var(--ac)','var(--sf2)',r?null:'—','var(--mu)')}<span style="flex:1"><b>اختبار شامل ${c.id}</b><br><span class="mu">${r?`آخر نتيجة ${r.score}/${r.total}`:'لم تختبر بعد'}</span></span></div><button class="btn p" data-act="exam" data-c="${c.id}" style="width:100%;margin-top:12px">${ic('play',18)} ابدأ</button></div>`}).join('')+`</div>`;
+let h=`<h1>الاختبارات</h1><p class="mu">اختبار شامل يختار 25 سؤال عشوائي من كل دروس الكورس، والاختبار الكبير 40 سؤال من الكورسات الأربعة.</p><div class="card cc" style="margin-bottom:12px"><span style="color:var(--ac)">${ic('clock',30)}</span><span style="flex:1"><b>اختبار بوقت</b><br><span class="mu">${TIMED?'مفعّل: دقيقة و12 ثانية لكل سؤال، ولما يخلص الوقت تطلع النتيجة':'متوقف: خذ وقتك'}</span></span><div class="seg"><button data-act="timed" class="${TIMED?'on':''}">${TIMED?'مفعّل':'إيقاف'}</button></div></div>${(()=>{const r=QZ['exam-ALL'];return`<div class="card cc big-ex">${ring(r?r.pct:0,64,7,'var(--lime)','rgba(255,255,255,.15)',r?null:'40','#fff')}<span style="flex:1"><b>الاختبار الشامل لكل الكورسات</b><br><span class="mu">40 سؤال من NWO201 إلى NWO204${r?` · آخر نتيجة ${r.score}/${r.total}`:''}</span></span><button class="btn l" data-act="exam" data-c="ALL">${ic('play',18)} ابدأ</button></div>`})()}<div class="grid" style="margin-top:12px">`+D.map(c=>{const r=QZ['exam-'+c.id];return`<div class="card"><div class="cc">${ring(r?r.pct:0,58,6,'var(--ac)','var(--sf2)',r?null:'—','var(--mu)')}<span style="flex:1"><b>اختبار شامل ${c.id}</b><br><span class="mu">${r?`آخر نتيجة ${r.score}/${r.total}`:'لم تختبر بعد'}</span></span></div><button class="btn p" data-act="exam" data-c="${c.id}" style="width:100%;margin-top:12px">${ic('play',18)} ابدأ</button></div>`}).join('')+`</div>`;
 h+=`<div class="card cc" style="margin-top:12px"><span style="color:var(--no)">${ic('warn',30)}</span><span style="flex:1"><b>مراجعة أخطائي</b><br><span class="mu">${wr?`${wr} سؤال غلطت فيها سابقاً — تنشال من القائمة لما تجاوبها صح`:'ما عندك أسئلة خاطئة حالياً'}</span></span><a class="btn ${wr?'l':''}" href="#review" ${wr?'':'aria-disabled="true"'}>ابدأ</a></div>`;
 h+='<h2>اختبارات الدروس</h2>';D.forEach(c=>{h+=`<h3>${c.id}</h3><div class="ls">`+c.lessons.map(l=>`<a href="#${lh(l.id)}" data-qz="1"><span class="badge">${l.code}</span><span class="lt">${e(l.title)}</span>${QZ[l.id]?`<span class="chip ${QZ[l.id].pct>=70?'ok':'no'}">${QZ[l.id].pct}%</span>`:`<span class="chip">${nQ(l)} س</span>`}</a>`).join('')+'</div>'});$('#main').innerHTML=h}
 /* ---------- library ---------- */
@@ -352,10 +408,242 @@ function notes(){setHead('ملاحظاتي',null);const k=ALL.filter(l=>(NT[l.id
 function srch(v){v=v.trim().toLowerCase();if(v.length<2){route();return}setHead('بحث',null);const r=[];ALL.forEach(l=>{const add=(k,t)=>{if(t&&String(t).toLowerCase().includes(v)&&r.length<80)r.push([l,k,t])};add('عنوان',l.title);l.summary.forEach(s=>{add('ملخص',s.h);s.i.forEach(x=>add('ملخص',x.t||x))});l.qs.forEach(q=>{add('سؤال',q.q);(q.o||[]).forEach(o=>add('سؤال',o));(q.A||[]).forEach(o=>add('سؤال',o));(q.B||[]).forEach(o=>add('سؤال',o))})});
 $('#main').innerHTML=`<h1>${r.length} نتيجة</h1>`+r.map(([l,k,t])=>`<a class="card" style="display:block;text-decoration:none;color:inherit;margin:10px 0" href="#${lh(l.id)}"><div class="row"><span class="chip">${l.course} ${l.code}</span><span class="chip">${k}</span></div><p class="en" style="margin:8px 0 0">${e(String(t).slice(0,240))}</p></a>`).join('')}
 function resetV(){setHead('تصفير التقدّم','#home');$('#main').innerHTML=`<div class="card" style="margin-top:20px;border-color:var(--no)"><h2 style="margin-top:0">تصفير التقدّم؟</h2><p>بيتم حذف حالة الدروس ونتائج الاختبارات وقائمة الأخطاء والملاحظات. تعديلاتك على الإجابات تبقى.</p><div class="row"><button class="btn" style="background:var(--no);border-color:var(--no);color:#fff" data-act="doReset">نعم، صفّر</button><a class="btn" href="#home">إلغاء</a></div></div>`}
+/* ---------- data for tools ---------- */
+const GLOS=[
+['AAAC','All Aluminum Alloy Conductor','موصل كله من سبائك الألمنيوم يستخدم في الخطوط الهوائية.'],
+['ACB','Air Circuit Breaker','قاطع هوائي: يطفي القوس الكهربائي بالهواء داخل حجرة الإطفاء (arc chute)، ويستخدم في الجهد المنخفض.'],
+['ACSR','Aluminum Conductor Steel Reinforced','موصل ألمنيوم مقوّى بقلب فولاذ، وهو الموصل القياسي لخطوط النقل في الشركة.'],
+['ALTC','Auto Load Tap Changer','مغيّر الخطوات الآلي تحت الحمل في المحول، اختصار يكتب في دفتر السجل.'],
+['ATPV','Arc Thermal Performance Value','أقصى طاقة حرارية (cal/cm²) يتحملها القماش قبل ما يسبب حرق من الدرجة الثانية.'],
+['AVR','Automatic Voltage Regulator','منظم الجهد الآلي.'],
+['BCU','Bay Control Unit','وحدة تحكم ومراقبة لكل خلية (bay) وحدة وحدة، تركب في لوحة التحكم المحلية ضمن نظام SAS.'],
+['BESS','Battery Energy Storage System','نظام تخزين الطاقة بالبطاريات: يخزن الطاقة ويرجعها للشبكة وقت الحاجة.'],
+['BMS','Battery Management System','نظام إدارة البطاريات: يراقب نسبة الشحن وحرارة الخلايا ويمنع الانفلات الحراري.'],
+['BSP','Bulk Supply Point','نقطة الإمداد الرئيسية: تخفض الجهد من 230 إلى 69 أو 115 kV وتغذي محطات التوزيع (grid stations).'],
+['CB','Circuit Breaker','قاطع الدائرة: يفتح ويقفل الدائرة تحت الحمل وتحت العطل.'],
+['CME','Circuit Main Earth','التأريض الرئيسي المعتمد اللي يركب بتعليمات مهندس التحكم قبل STW أو SFT، وما يشال إلا بعد إغلاق الوثيقة.'],
+['CN','Caution Notice','لوحة تحذير صفراء توضع على المعدة المعزولة أو على أدوات تشغيلها: لا تعبث.'],
+['CSDP','Centralized Safety Document Program','البرنامج المركزي المحوسب اللي يصدر منه RCC كل وثائق السلامة.'],
+['CT','Current Transformer','محول التيار: يخفض التيار العالي (للقياس والحماية) إلى 5 A أو 1 A. لا تفتح ثانويه والتيار ماشي.'],
+['CVT','Capacitor Voltage Transformer','محول جهد بمقسم مكثفات، يستخدم من 69 إلى 800 kV.'],
+['DN','Danger Notice','لوحة خطر حمراء توضع على المعدات الحية (energized).'],
+['EFI','Earth Fault Indicator','مؤشر عطل أرضي في وحدات RMU: يشتغل عند حوالي 50 A ويساعد في تحديد مكان العطل.'],
+['GCB','Gas Circuit Breaker','قاطع يطفي القوس بغاز SF6.'],
+['GIS','Gas Insulated Substation','محطة معزولة بغاز SF6: المعدات داخل أوعية معدنية مملوءة بالغاز، صغيرة الحجم.'],
+['HLW','Hot Line Work','وثيقة العمل على الخطوط الحية: يصدرها RCC للشخص B1 ويسلمها لفريق B2.'],
+['LCC','Local Control Cabinet','خزانة التحكم المحلية للمعدات.'],
+['HMI','Human Machine Interface','شاشة التشغيل اللي يتعامل معها المشغل لمراقبة المحطة والتحكم فيها.'],
+['HT','Hold Tag','بطاقة حمراء وبيضاء مع قفل السلامة على المعدة المعزولة أو المؤرضة، عليها الاسم والتاريخ ورقم الوثيقة.'],
+['IBT','Inter-Bus Transformer','محول يربط بين باسين بجهدين مختلفين (مثل 69 و230 kV) والقدرة تمشي في الاتجاهين.'],
+['IED','Intelligent Electronic Device','جهاز إلكتروني ذكي مثل مرحلات الحماية الرقمية.'],
+['IER','Isolation or Earthing Request','طلب عزل أو تأريض يتبادل بين مراكز التحكم عند نقاط الربط (أرامكو، التحلية، سابك).'],
+['LDC','Load Dispatch Center','مركز توزيع الأحمال: مركز التشغيل والتخطيط والمراقبة والتحكم في الشبكة.'],
+['LOA','Limitation of Access','وثيقة تحديد الوصول: للعمل قرب معدات حية لما ما ينفع STW ولا SFT.'],
+['MCB','Miniature Circuit Breaker','قاطع صغير لدوائر التحكم والتغذية المساعدة.'],
+['NLTC','No-Load Tap Changer','مغير خطوات يدوي يشتغل فقط والمحول مفصول.'],
+['OCB','Oil Circuit Breaker','قاطع زيتي: ما عاد يستخدم في الشبكة بسبب خطر حريق الزيت.'],
+['OL','Standard Operation Lock','قفل تشغيل ذهبي بمفتاح ماستر: يقفل مفاتيح الاختيار وصندوق المفاتيح.'],
+['OLTC','On-Load Tap Changer','مغير الخطوات تحت الحمل: يغير جهد المحول بدون فصله.'],
+['ONAN','Oil Natural Air Natural','تبريد المحول بالزيت والهواء بشكل طبيعي بدون مراوح أو مضخات.'],
+['ONAF','Oil Natural Air Forced','تبريد بالزيت طبيعي والهواء بالمراوح.'],
+['PCS','Power Conversion System','نظام تحويل القدرة في BESS: يحول DC إلى AC للشبكة والعكس للشحن.'],
+['PEA','Portable Earth Application','وثيقة تركيب التأريض المتنقل لما ما يكون فيه مفتاح CME أو ما يشتغل. آخر وثيقة تنقفل.'],
+['PPE','Personal Protective Equipment','معدات الحماية الشخصية. فئات القوس: CAT1 ≥ 4، CAT2 ≥ 8، CAT3 ≥ 25، CAT4 ≥ 40 cal/cm².'],
+['PT / VT','Potential / Voltage Transformer','محول الجهد: يخفض الجهد العالي لأجهزة القياس والحماية.'],
+['RCC','Regional Control Center','مركز التحكم الإقليمي: يصدر وثائق السلامة ويعطي تعليمات التحويل.'],
+['RFE','Ready for Energization','جاهز للتشغيل: يبلغ المشغل RCC إن المعدة جاهزة ترجع للخدمة.'],
+['RFW','Ready for Work','جاهز للعمل: المعدة معزولة ومؤرضة ومقفلة وجاهزة لإصدار الوثيقة.'],
+['RMU','Ring Main Unit','وحدة الحلقة الرئيسية: مفاتيح للكابلات الداخلة والخارجة ومفتاح بفيوز للمحول.'],
+['RTU','Remote Terminal Unit','جهاز ميداني يجمع القراءات والحالات ويرسلها لـ SCADA وينفذ الأوامر.'],
+['SA','Senior Authorization','التفويض الأعلى (البطاقة الوردية).'],
+['SAS','Substation Automation System','نظام أتمتة المحطة: مستوى المحطة ومستوى الخلية ومستوى المعدات.'],
+['SCADA','Supervisory Control And Data Acquisition','نظام التحكم الإشرافي وجمع البيانات للتحكم في الشبكة عن بعد.'],
+['SF6','Sulphur Hexafluoride','غاز عازل قوي (حوالي 2.5 مرة الهواء) ويطفي القوس، ثقيل وخامل.'],
+['SFT','Sanction for Test','وثيقة الاختبار: للفحوصات على المعدات، وما تصدر للمقاولين.'],
+['SH','Safety Hasp','مشبك أقفال فولاذي أحمر يشيل لين 6 أقفال.'],
+['SL','Safety Lock','قفل سلامة ملون بمفتاح خاص فيه، كل لون لقسم معين.'],
+['STW','Sanction to Work','تصريح العمل: يصدره RCC على معدة معزولة من كل المصادر ومؤرضة.'],
+['SVC','Static VAR Compensator','معوض قدرة غير فعالة ثابت بالثايرستور.'],
+['UPS','Uninterruptible Power Supply','مصدر طاقة غير منقطع.'],
+['VCB','Vacuum Circuit Breaker','قاطع فاكيوم: القوس ينطفي عند أول نقطة صفر للتيار.'],
+['XLPE','Cross-Linked Polyethylene','عازل البولي إيثيلين المتشابك، الأكثر استخداماً في الكابلات.'],
+];
+const SIMS=[
+{t:'عزل مغذي 13.8 kV للصيانة',d:'لوحة metal-clad والقاطع على عربة (trolley). رتّب الخطوات من أول خطوة.',s:[
+['استلام التعليمات من RCC وتكرارها كاملة (read back)','أي تعليمة تشغيلية لازم تتكرر للمرسل قبل التنفيذ.'],
+['فتح قاطع المغذي (OPEN)','القاطع هو اللي يفصل الحمل، فهو أول شي ينفتح.'],
+['التأكد من الفتح: اللمبة خضراء والأمبير صفر','لا تعتمد على الأمر بس، تأكد من المؤشرات.'],
+['سحب العربة من SERVICE إلى TEST','ما تتحرك العربة إلا والقاطع مفتوح.'],
+['التأكد من عدم وجود جهد على الكابل','لازم تتأكد إن المعدة ميتة قبل التأريض.'],
+['إغلاق مفتاح التأريض','التأريض بعد التأكد من عدم الجهد، والإنترلوك يمنعه والعربة في SERVICE.'],
+['تركيب أقفال السلامة SL وبطاقات HT ووضع المفاتيح في صندوق الأقفال','ما فيه بطاقة بدون قفل ولا قفل بدون بطاقة.'],
+['وضع لوحة CN على المعزول وDN على الحي','تحذير الناس من المعدات الحية القريبة.'],
+['إبلاغ RCC إن المعدة RFW وإصدار STW للمستلم','الوثيقة تصدر آخر شي بعد ما تكون المعدة آمنة.']]},
+{t:'إرجاع المغذي للخدمة بعد الصيانة',d:'الشغل خلص. رتّب خطوات الإرجاع.',s:[
+['المستلم يقفل STW ويشيل قفله وبطاقته ويبلغ RCC إنه خالص','ما ينشال أي قفل قبل ما يخلص الشغل ويطلع الكل.'],
+['المشغل يتأكد ما بقى أي قفل على صندوق الأقفال ويأخذ المفاتيح','كل مستلم لازم يكون شال قفله.'],
+['إزالة أقفال السلامة والبطاقات من نقاط العزل والتأريض',''],
+['فتح مفتاح التأريض','لازم التأريض يكون مفتوح قبل أي تغذية.'],
+['إبلاغ RCC إن المعدة RFE','جاهزة للتشغيل.'],
+['إدخال العربة من TEST إلى SERVICE والقاطع مفتوح',''],
+['إغلاق القاطع بتعليمات RCC',''],
+['التأكد: اللمبة حمراء وفيه قراءة حمل',''],
+['التسجيل في دفتر السجل بتوقيت 24 ساعة','كل خطوة تنكتب بالوقت ورقم المعدة.']]},
+{t:'عزل خط نقل 115 kV للعمل عليه',d:'خط بين محطتين (طرف 1 وطرف 2).',s:[
+['فتح قاطع الخط في الطرف الأول','القواطع تنفتح قبل السكاكين لأن السكاكين ما تفصل حمل.'],
+['فتح قاطع الخط في الطرف الثاني','الخط لازم ينفصل من كل المصادر.'],
+['فتح سكاكين العزل (D) للخط في الطرفين','عزل مرئي بعد ما انفتحت القواطع.'],
+['التأكد من عدم وجود جهد على الخط',''],
+['إغلاق مفاتيح تأريض الخط (K) في الطرفين','التأريض الرئيسي CME في كل طرف.'],
+['تركيب SL وHT على نقاط العزل والتأريض',''],
+['إصدار STW من RCC للمستلم','وقبل إغلاقه بعدين: المستلم يتأكد من شيل كل الأرضيات الشخصية.']]},
+{t:'إخراج محول قدرة من الخدمة',d:'محول في محطة توزيع.',s:[
+['نقل الحمل أو تخفيفه حسب البرنامج','عشان ما تنقطع الكهرباء عن المشتركين.'],
+['فتح قاطع جهة الجهد المنخفض (LV)','فصل الحمل أول.'],
+['فتح قاطع جهة الجهد العالي (HV)',''],
+['فتح سكاكين العزل في الجهتين',''],
+['عزل المساعدات وثانوي محول الجهد VT','كل نقطة عزل خطوة مستقلة في البرنامج.'],
+['التأكد من عدم وجود جهد',''],
+['تأريض الجهتين HV وLV',''],
+['تركيب الأقفال والبطاقات ثم إصدار STW','']]},
+{t:'تأريض كابل حلقة في RMU',d:'وحدة RMU فيها مفتاح بثلاث أوضاع ON / OFF / EARTH.',s:[
+['التأكد إن ضغط الغاز في المنطقة الخضراء (لو SF6)','لو مافيه ضغط لا تشغّل.'],
+['تحويل مفتاح الكابل إلى OFF',''],
+['التأكد إن لمبات النيون مطفية','يعني مافيه جهد على الكابل.'],
+['تحويل المفتاح إلى EARTH','يقفل مع عقارب الساعة ويطلع المؤشر الأحمر.'],
+['قفل المفتاح بقفل السلامة وبطاقة HT','']]},
+];
+const GUIDE=[
+['لمبات القاطع في لوحة التحكم',[['أحمر','القاطع مقفل (Closed)','r'],['أخضر','القاطع مفتوح (Open / Tripped)','g'],['لمبة التعارض','مفتاح التحكم ما يطابق وضع القاطع الحقيقي (مثلاً فصل بالحماية)','y']]],
+['لوحة المحاكاة (Mimic)',[['خط أخضر','الخطوط اللي عليها حمل','g'],['خط أحمر','الخط البديل الاحتياطي','r']]],
+['علامات وأقفال السلامة',[['CN أصفر','لوحة تحذير على المعدة المعزولة','y'],['DN أحمر','لوحة خطر على المعدة الحية','r'],['HT أحمر وأبيض','بطاقة مع قفل السلامة','rw'],['SL ملون','قفل سلامة بمفتاح خاص، كل لون لقسم','b'],['OL ذهبي','قفل تشغيل بمفتاح ماستر','o'],['صندوق الأقفال أحمر','فيه كل مفاتيح أقفال السلامة','r'],['شريط أحمر وأبيض','يحدد المعدات الحية جنب منطقة العمل','rw'],['شريط أسود وأصفر','يحدد حدود منطقة العمل','ky']]],
+['ألوان بطاقات التفويض',[['وردي','SA التفويض الأعلى','p'],['برتقالي','B1 / B2 الخطوط الحية','o'],['أصفر','الأشخاص المفوضين (Authorized)','y'],['أبيض','الأشخاص المؤهلين (Competent)','w']]],
+['السيليكا جل في مجفف المحول',[['أزرق','جافة وسليمة','b'],['وردي','رطبة، لازم تتغير','p']]],
+['دفتر السجل',[['أحمر مع خط','تركيب أو شيل التأريض','r'],['توقيت 24 ساعة','كل قيد بالتاريخ والوقت','w']]],
+];
+const AUTHL=[['SA','كل العمليات حتى الجهد المحدد واستلام STW وSFT وLOA وPEA (صيانة)، أو إصدارها (مهندس تحكم)'],['A1','كل العمليات حتى الجهد المحدد واستلام PEA'],['A2','كل العمليات (التوزيع: على المغذيات الخارجة)'],['A3','استلام LOA لعمل مقاول محدد'],['B1','استلام HLW من RCC وتسليمه لـ B2'],['B2','استلام HLW عن طريق B1 وتنفيذ العمل الحي'],['C1','استلام STW وSFT وLOA'],['C2','استلام LOA'],['C3','دخول المحطات للقراءات والتفتيش']];
+
+/* ---------- tools: shared ---------- */
+const TODAY=()=>new Date().toLocaleDateString('en-CA');
+const addD=(d,n)=>{const x=new Date(d+'T12:00:00');x.setDate(x.getDate()+n);return x.toLocaleDateString('en-CA')};
+let DAYS=G('nwo_days',[]),FC=G('nwo_fc',{}),TIMED=G('nwo_timed',false),FCS=G('nwo_fcs','ALL'),QRC=G('nwo_qrc','NWO201');
+function markDay(){const t=TODAY();if(!DAYS.includes(t)){DAYS.push(t);DAYS=DAYS.slice(-500);S('nwo_days',DAYS)}}
+const skT=n=>n===1?'أول يوم في سلسلتك':n===2?'يومين متتاليين':n<=10?n+' أيام متتالية':n+' يوم متتالي';
+function streak(){const s=new Set(DAYS);let d=TODAY();if(!s.has(d))d=addD(d,-1);let n=0;while(s.has(d)){n++;d=addD(d,-1)}return n}
+const IC2={cards:'<rect x="3" y="6" width="13" height="15" rx="2"/><path d="M8 3h11a2 2 0 012 2v12"/>',az:'<path d="M4 18l4-12 4 12M5.5 14h5M14 6h6l-6 12h6"/>',sw:'<circle cx="5" cy="12" r="2"/><circle cx="19" cy="12" r="2"/><path d="M7 12h3l6-5M17 12h-1"/>',pal:'<path d="M12 3a9 9 0 100 18c1 0 1.5-.7 1.5-1.5 0-1.2-1-1.5-1-2.5s.8-1.5 2-1.5H17a4 4 0 004-4c0-4.7-4-8.5-9-8.5z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/>',calc:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/>',chart:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',bell:'<path d="M6 16V11a6 6 0 0112 0v5l2 2H4z"/><path d="M10 21h4"/>',save:'<path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/>',users:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0113 0M16 4.5a3.5 3.5 0 010 7M18 14a5 5 0 014 6"/>',list:'<path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/>',flame:'<path d="M12 21c-4 0-7-2.7-7-6.5 0-3 2-5 3.5-6.5.3 2 1.3 3 2.5 3.5C11 8 12 5 14.5 3c.5 3 4.5 5.5 4.5 11 0 4-3 7-7 7z"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',note:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>'};
+Object.assign(IC,IC2);
+const segC=(act,val,all)=>`<div class="seg">${(all?[['ALL','الكل']]:[]).concat(D.map(c=>[c.id,c.id.slice(3)])).map(([v,t])=>`<button data-act="${act}" data-v="${v}" class="${val===v?'on':''}">${t}</button>`).join('')}</div>`;
+function fileOut(name,text,type){const blob=new Blob([text],{type});if(!PWA&&DL){DL.save({filename:name,data:blob}).then(()=>toast('تم')).catch(()=>toast('تم الإلغاء'));return}const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500)}
+/* ---------- tools hub ---------- */
+function fcDue(scope){const t=TODAY();let n=0;ALL.forEach(l=>{if(scope&&scope!=='ALL'&&l.course!==scope)return;l.qs.forEach((q,i)=>{if(!isQ(q))return;const f=FC[l.id+'#'+i];if(!f||f.d<=t)n++})});return n}
+function tools(){setHead('الأدوات',null);const T=[
+['#fc','cards','بطاقات المراجعة',`${fcDue('ALL')} بطاقة للمراجعة اليوم`],
+['#gl','az','قاموس المصطلحات',`${GLOS.length} مصطلح واختصار`],
+['#qr','list','ملخص سريع','أهم النقاط لكل كورس'],
+['#sim','sw','محاكي التحويل',`${SIMS.length} سيناريوهات عزل وإرجاع`],
+['#guide','pal','دليل الألوان والرموز','اللمبات والأقفال وكود المعدات'],
+['#calc','calc','الحاسبات','القدرة ومعامل القدرة والأحمال وCT'],
+['#stats','chart','إحصائياتي','نقاط ضعفك ونسبك'],
+['#ch','users','تحدّى زميلك','نفس الأسئلة لك وله'],
+['#remind','bell','تذكير يومي','في تقويم جوالك'],
+['#backup','save','نسخة احتياطية','انقل تقدّمك لجهاز ثاني'],
+['#notes','note','ملاحظاتي',`${ALL.filter(l=>(NT[l.id]||'').trim()).length} ملاحظة`]];
+$('#main').innerHTML=`<h1>الأدوات</h1><div class="tl">${T.map(([h,i,t,s])=>`<a href="${h}"><span class="tli">${ic(i)}</span><b>${t}</b><small>${s}</small></a>`).join('')}</div>`}
+/* ---------- flashcards ---------- */
+const FCI=[0,1,3,7,14,30];let FQ=null;
+function fcBuild(){const t=TODAY(),c=[];ALL.forEach(l=>{if(FCS!=='ALL'&&l.course!==FCS)return;l.qs.forEach((q,i)=>{if(!isQ(q))return;const k=l.id+'#'+i,f=FC[k];if(!f||f.d<=t)c.push({k,lid:l.id,i,w:WR[k]?0:f?1+f.b:7,r:Math.random()})})});c.sort((a,b)=>a.w-b.w||a.r-b.r);return c.slice(0,20)}
+function fcStats(){const b=[0,0,0,0,0,0];let tot=0;ALL.forEach(l=>{if(FCS!=='ALL'&&l.course!==FCS)return;l.qs.forEach((q,i)=>{if(!isQ(q))return;tot++;const f=FC[l.id+'#'+i];if(f)b[f.b]++})});return{b,tot,seen:b.reduce((a,x)=>a+x,0)}}
+function fcHome(){setHead('بطاقات المراجعة','#tools');FQ=null;const st=fcStats(),due=fcDue(FCS);
+$('#main').innerHTML=`<h1>بطاقات المراجعة</h1><p class="mu">تشوف السؤال، تفكر بالجواب، تقلب البطاقة وتقيّم نفسك. اللي تعرفه يتأخر رجوعه (1، 3، 7، 14، 30 يوم) واللي تغلط فيه يرجع لك أسرع. الأسئلة اللي غلطت فيها بالاختبارات تطلع أول.</p>${segC('fcs',FCS,true)}
+<div class="card" style="margin-top:14px"><div class="row" style="justify-content:space-between"><b>${due} بطاقة مستحقة اليوم</b><span class="mu">شفت ${st.seen} من ${st.tot}</span></div><div class="boxes">${['جديد/صعب','يوم','3 أيام','أسبوع','أسبوعين','شهر'].map((t,k)=>`<div><b>${k===0?st.b[0]+(st.tot-st.seen):st.b[k]}</b><span>${t}</span></div>`).join('')}</div><button class="btn p" data-act="fcgo" style="width:100%;margin-top:12px" ${due?'':'disabled'}>${ic('play',18)} ابدأ (حتى 20 بطاقة)</button>${due?'':'<p class="mu" style="margin:8px 0 0">خلصت مراجعة اليوم لهذا الاختيار 👏</p>'}</div>`}
+function fcAnsHtml(q){if(q.t==='tf')return`<div class="fca">${q.ans?'True — صح':'False — خطأ'}</div>`;if(q.t==='mcq')return`<div class="fca"><span class="k">${al(q.ans)})</span> <span class="tx">${e(q.o[q.ans])}</span></div>`;if(q.t==='fill')return`<div class="fca tx">${e(q.ans||'—')}</div>`;return matchTable(q)}
+function fcView(flip){const z=FQ;if(!z)return fcHome();setHead('بطاقات المراجعة','#fc');const c=z.q[z.i];
+if(!c){markDay();$('#main').innerHTML=`<div class="qz res fade">${ring(z.n?Math.round(z.ok*100/z.n):0,130,12,'var(--ac)','var(--sf2)')}<h2>خلصت الجلسة</h2><p class="mu">عرفت ${z.ok} من ${z.n} بطاقة · رجّعت ${z.again} مرة</p><div class="row" style="justify-content:center"><button class="btn p" data-act="fcgo">جلسة ثانية</button><a class="btn" href="#tools">الأدوات</a></div></div>`;return}
+const l=L[c.lid],q=l.qs[c.i];
+$('#main').innerHTML=`<div class="qtop"><span class="chip">${z.i+1} / ${z.q.length}</span><span class="chip">${l.course} ${l.code}</span><span class="chip ok">${z.ok} ✓</span></div><div class="bar" style="margin:8px 0 14px"><i style="width:${Math.round(z.i*100/z.q.length)}%"></i></div>
+<div class="fcard ${flip?'flip':''} fade"><div class="en"><p class="qt tx">${q.t==='match'?'Match (A) with (B)':e(q.q)}</p>${q.t==='mcq'&&!flip?`<ol type="a" class="fco">${q.o.map(o=>`<li class="tx">${e(o)}</li>`).join('')}</ol>`:''}${q.t==='match'&&!flip?`<p class="mu">${q.A.map((a,j)=>(j+1)+'. '+e(a)).join('<br>')}</p>`:''}${flip?`<div class="fcb"><span class="mu" style="direction:rtl;display:block">الإجابة:</span>${fcAnsHtml(q)}</div>`:''}</div></div>
+${flip?`<div class="row fcbtn"><button class="btn no" data-act="fcr" data-v="0">ما عرفتها ↺</button><button class="btn p" data-act="fcr" data-v="1">عرفتها ✓</button></div>`:`<button class="btn l" data-act="fcflip" style="width:100%;margin-top:14px">اقلب البطاقة</button>`}`;applyAR($('#main'))}
+function fcRate(ok){const z=FQ,c=z.q[z.i],f=FC[c.k]||{b:0};if(ok){if(!c.re)z.ok++;f.b=Math.min(5,(FC[c.k]?f.b+1:1));f.d=addD(TODAY(),FCI[f.b]);if(WR[c.k]){delete WR[c.k];S('nwo_wr',WR)}}else{f.b=0;f.d=TODAY();z.again++;if(!c.re)z.q.push(Object.assign({},c,{re:1}))}FC[c.k]=f;S('nwo_fc',FC);z.i++;fcView(false);scrollTo(0,0)}
+/* ---------- glossary ---------- */
+function gloss(){setHead('قاموس المصطلحات','#tools');$('#main').innerHTML=`<h1>قاموس المصطلحات</h1><input class="inp" id="glq" type="search" placeholder="ابحث: STW، تأريض، breaker…" autocomplete="off"><div id="gll" style="margin-top:12px"></div>`;glFill('')}
+function glFill(v){v=v.trim().toLowerCase();const r=GLOS.filter(g=>!v||g.join(' ').toLowerCase().includes(v)).sort((a,b)=>a[0].localeCompare(b[0]));$('#gll').innerHTML=r.length?`<div class="gls">${r.map(([a,f,t])=>`<div class="gl"><div class="en"><b>${e(a)}</b> <span class="mu">${e(f)}</span></div><p>${e(t)}</p></div>`).join('')}</div>`:'<div class="empty">ما لقيت شي.</div>'}
+/* ---------- quick review ---------- */
+function qrev(){setHead('ملخص سريع','#tools');const c=D.find(x=>x.id===QRC)||D[0];
+$('#main').innerHTML=`<h1>ملخص سريع</h1><p class="mu">أهم النقاط من كل قسم في الدروس، للمراجعة السريعة قبل الاختبار. الملخص الكامل داخل كل درس.</p>${segC('qrc',c.id,false)}`+c.lessons.map(l=>`<details class="card qr"><summary><span class="badge">${l.code}</span><b class="en">${e(l.title)}</b></summary><div class="en">${l.summary.map(s=>`<h4>${e(s.h)}</h4><ul>${s.i.slice(0,2).map(x=>`<li><span class="tx">${fmtB(x.t||x)}</span></li>`).join('')}</ul>`).join('')}</div><a class="btn g" href="#${lh(l.id)}">افتح الدرس ←</a></details>`).join('');applyAR($('#main'))}
+/* ---------- switching simulator ---------- */
+let SM=null;
+function simList(){setHead('محاكي التحويل','#tools');SM=null;const R=G('nwo_sim',{});
+$('#main').innerHTML=`<h1>محاكي التحويل</h1><p class="mu">تطلع لك خطوات برنامج التحويل مخلوطة، واضغطها بالترتيب الصحيح. هذي سيناريوهات تدريبية مبنية على قواعد الكتب، والمرجع في الشغل هو برنامج التحويل المعتمد وتعليمات RCC.</p><div class="ls">${SIMS.map((s,k)=>`<a href="#sim-${k}"><span class="badge">${k+1}</span><span class="lt" style="direction:rtl;text-align:right">${s.t}</span>${R[k]!=null?`<span class="chip ${R[k]===0?'ok':'in'}">${R[k]===0?'بدون أخطاء':R[k]+' أخطاء'}</span>`:`<span class="chip">${s.s.length} خطوات</span>`}</a>`).join('')}</div>`}
+function simStart(k){const s=SIMS[k];if(!s)return simList();SM={k,done:[],err:0,pool:shuffle(s.s.map((_,i)=>i)),bad:null};simView()}
+function simView(){const z=SM,s=SIMS[z.k];setHead('محاكي التحويل','#sim');const fin=z.done.length===s.s.length;
+let h=`<h2 style="margin-top:6px">${s.t}</h2><p class="mu">${s.d}</p><div class="row"><span class="chip">${z.done.length} / ${s.s.length}</span><span class="chip ${z.err?'no':'ok'}">أخطاء: ${z.err}</span></div><ol class="simd">${z.done.map(i=>`<li><b>${e(s.s[i][0])}</b>${s.s[i][1]?`<small>${e(s.s[i][1])}</small>`:''}</li>`).join('')}</ol>`;
+if(fin){const R=G('nwo_sim',{});if(R[z.k]==null||z.err<R[z.k])R[z.k]=z.err;S('nwo_sim',R);markDay();h+=`<div class="fb ${z.err?'no':'ok'}"><div class="big">${z.err?`خلصت مع ${z.err} أخطاء`:'ممتاز! الترتيب كامل صح ✓'}</div></div><div class="row" style="margin-top:12px"><button class="btn p" data-act="simgo" data-v="${z.k}">أعد السيناريو</button>${SIMS[z.k+1]?`<a class="btn l" href="#sim-${z.k+1}">السيناريو التالي</a>`:''}<a class="btn" href="#sim">كل السيناريوهات</a></div>`}
+else h+=`<h3>وش الخطوة ${z.done.length+1}؟</h3><div class="simp">${z.pool.filter(i=>!z.done.includes(i)).map(i=>`<button class="op${z.bad===i?' no shake':''}" data-act="simp" data-v="${i}"><span>${e(s.s[i][0])}</span></button>`).join('')}</div>`;
+$('#main').innerHTML=h}
+function simPick(i){const z=SM,s=SIMS[z.k];if(i===z.done.length){z.done.push(i);z.bad=null}else{z.err++;z.bad=i;toast('مو هذي الخطوة الحين')}simView()}
+/* ---------- guide ---------- */
+const SWL={A:'قاطع 380–69 kV (Power switchgear)',B:'قاطع 13.8 kV (Distribution switchgear)',D:'سكينة عزل (Disconnect switch)',K:'مفتاح تأريض (Grounding switch)'},SWV={3:'13.8 kV',4:'34.5 kV',5:'69 kV',6:'115 kV'};
+function guide(){setHead('دليل الألوان والرموز','#tools');let h=`<h1>دليل الألوان والرموز</h1><div class="card"><b>فك كود المعدة</b><p class="mu" style="margin:4px 0 10px">حرف + 3 أرقام. الحرف نوع المعدة، الرقم الأول الجهد، وآخر رقمين التسلسل. جرّب: D420 أو B314</p><input class="inp en" id="swc" placeholder="مثال: K677" maxlength="6" autocomplete="off"><div id="swr" class="swr"></div></div>`;
+h+=GUIDE.map(([t,a])=>`<h2>${t}</h2><div class="gd">${a.map(([k,v,c])=>`<div><i class="sw-${c}"></i><b>${e(k)}</b><span>${e(v)}</span></div>`).join('')}</div>`).join('');
+h+=`<h2>مستويات التفويض</h2><div class="gls">${AUTHL.map(([a,t])=>`<div class="gl"><b class="en">${a}</b><p>${e(t)}</p></div>`).join('')}</div>`;
+h+=`<h2>ترقيم برنامج التحويل</h2><div class="card"><p class="en" style="font-size:1.2rem;margin:0"><b>19 / CL / 0001 / RYD</b></p><p class="mu" style="margin:6px 0 0">السنة / المنطقة (CL وسطى، EN شرقية، SN جنوبية، WN غربية، NE، NW) / التسلسل السنوي / المنطقة الفرعية. البرامج الطارئة والـ Black start تستخدم RCC بدل المنطقة، وإعادة التشكيل تنتهي بـ CONFIG.</p></div>`;
+h+=`<h2>فئات ملابس الحماية من القوس</h2><div class="gd">${[['CAT 1','≥ 4 cal/cm²'],['CAT 2','≥ 8 cal/cm²'],['CAT 3','≥ 25 cal/cm²'],['CAT 4','≥ 40 cal/cm²']].map(([a,b])=>`<div><i class="sw-k"></i><b>${a}</b><span class="en">${b}</span></div>`).join('')}</div>`;
+$('#main').innerHTML=h}
+function swDecode(v){v=v.trim().toUpperCase();const r=$('#swr');if(!r)return;const m=v.match(/^([ABDK])(\d)(\d\d)$/);if(!v){r.innerHTML='';return}if(!m){r.innerHTML='<span class="mu">اكتب حرف (A أو B أو D أو K) وبعده 3 أرقام</span>';return}r.innerHTML=`<div><b>${SWL[m[1]]}</b></div><div>الجهد: <b>${SWV[m[2]]||'جهد أعلى (230 أو 380 kV)'}</b></div><div>رقم المعدة: <b>${+m[3]}</b></div>`}
+/* ---------- calculators ---------- */
+const num=id=>{const v=parseFloat(($('#'+id)||{}).value);return isFinite(v)?v:NaN};
+const fx=(v,d=2)=>isFinite(v)?(+v.toFixed(d)).toLocaleString('en-US'):'—';
+function calc(){setHead('الحاسبات','#tools');const f=(id,l,ph,v)=>`<label class="fld"><span>${l}</span><input class="inp en" id="${id}" inputmode="decimal" placeholder="${ph}" value="${v??''}"></label>`;
+$('#main').innerHTML=`<h1>الحاسبات</h1>
+<div class="card cal"><h3>القدرة (مثلث القدرة)</h3><div class="seg"><button data-act="ph" data-v="3" class="on" id="ph3">3 فاز</button><button data-act="ph" data-v="1" id="ph1">1 فاز</button></div><div class="fg">${f('cv','الجهد kV (خط لخط)','13.8',13.8)}${f('ci','التيار A','400',400)}${f('cpf','معامل القدرة PF','0.85',0.85)}</div><div class="out" id="o1"></div><p class="mu">S = √3·V·I ، P = S·cosΦ ، Q = S·sinΦ</p></div>
+<div class="card cal"><h3>تحسين معامل القدرة (المكثفات)</h3><div class="fg">${f('kp','القدرة الفعالة kW','1000',1000)}${f('p1','PF الحالي','0.75',0.75)}${f('p2','PF المطلوب','0.95',0.95)}</div><div class="out" id="o2"></div><p class="mu">Qc = P × (tanΦ1 − tanΦ2)</p></div>
+<div class="card cal"><h3>عوامل الأحمال</h3><div class="fg">${f('lc','الحمل الموصول kW','500',500)}${f('lm','أقصى طلب kW','350',350)}${f('la','متوسط الحمل kW','210',210)}${f('ls','مجموع أقصى طلب للأفراد kW','420',420)}</div><div class="out" id="o3"></div><p class="mu">Demand = أقصى طلب ÷ الموصول · Load = المتوسط ÷ أقصى طلب · Diversity = مجموع أقصى طلب الأفراد ÷ أقصى طلب النظام · Coincidence = 1 ÷ Diversity</p></div>
+<div class="card cal"><h3>محول التيار CT</h3><div class="fg">${f('ctp','الابتدائي A','750',750)}${f('cts','الثانوي A','5',5)}${f('ctm','القراءة على الثانوي A','3.2',3.2)}</div><div class="out" id="o4"></div></div>`;calcRun()}
+let PH=3;
+function calcRun(){const V=num('cv'),I=num('ci'),pf=num('cpf');const Sk=(PH===3?Math.sqrt(3):1)*V*I,ph=Math.acos(Math.min(1,Math.max(0,pf)));
+$('#o1').innerHTML=`<div><span>S</span><b>${fx(Sk/1000)} MVA</b><small>${fx(Sk,0)} kVA</small></div><div><span>P</span><b>${fx(Sk*pf/1000)} MW</b><small>${fx(Sk*pf,0)} kW</small></div><div><span>Q</span><b>${fx(Sk*Math.sin(ph)/1000)} MVAR</b><small>${fx(Sk*Math.sin(ph),0)} kVAR</small></div>`;
+const P=num('kp'),a=num('p1'),b=num('p2'),qc=P*(Math.tan(Math.acos(a))-Math.tan(Math.acos(b)));$('#o2').innerHTML=`<div><span>المكثفات المطلوبة</span><b>${fx(qc,1)} kVAR</b></div><div><span>kVA قبل</span><b>${fx(P/a,0)}</b></div><div><span>kVA بعد</span><b>${fx(P/b,0)}</b></div>`;
+const c=num('lc'),m=num('lm'),av=num('la'),sm=num('ls');$('#o3').innerHTML=`<div><span>Demand factor</span><b>${fx(m/c)}</b></div><div><span>Load factor</span><b>${fx(av/m)}</b></div><div><span>Diversity factor</span><b>${fx(sm/m)}</b></div><div><span>Coincidence</span><b>${fx(m/sm)}</b></div>`;
+const cp=num('ctp'),cs=num('cts'),cm=num('ctm');$('#o4').innerHTML=`<div><span>النسبة</span><b>${fx(cp/cs,0)} : 1</b></div><div><span>التيار الابتدائي</span><b>${fx(cm*cp/cs,1)} A</b></div>`}
+/* ---------- stats ---------- */
+function stats(){setHead('إحصائياتي','#tools');const sk=streak(),qk=Object.keys(QZ).filter(k=>L[k]),fs=fcStats();
+const wk=ALL.map(l=>{const w=l.qs.filter((q,i)=>WR[l.id+'#'+i]).length,p=QZ[l.id]?QZ[l.id].pct:null;return{l,w,p,s:(p==null?60:p)-w*8}}).filter(x=>x.w||x.p!=null).sort((a,b)=>a.s-b.s).slice(0,6);
+const days=[];for(let i=13;i>=0;i--){const d=addD(TODAY(),-i);days.push([d,DAYS.includes(d)])}
+let h=`<h1>إحصائياتي</h1><div class="sts"><div><b>${sk}</b><span>أيام متتالية</span></div><div><b>${DAYS.length}</b><span>أيام مذاكرة</span></div><div><b>${pct(ALL)}%</b><span>الدروس المكتملة</span></div><div><b>${qk.length?Math.round(qk.reduce((a,k)=>a+QZ[k].pct,0)/qk.length)+'%':'—'}</b><span>متوسط اختبارات الدروس</span></div></div>
+<h2>آخر 14 يوم</h2><div class="days">${days.map(([d,o])=>`<i class="${o?'on':''}" title="${d}"><span>${+d.slice(8)}</span></i>`).join('')}</div>
+<h2>حسب الكورس</h2><div class="grid">${D.map(c=>{const ql=c.lessons.filter(l=>QZ[l.id]),av=ql.length?Math.round(ql.reduce((a,l)=>a+QZ[l.id].pct,0)/ql.length):null,ex=QZ['exam-'+c.id],w=Object.keys(WR).filter(k=>L[k.split('#')[0]]&&L[k.split('#')[0]].course===c.id).length;return`<div class="card"><b>${c.id}</b><div class="kv"><span>الدروس المكتملة</span><b>${pct(c.lessons)}%</b><span>متوسط اختبارات الدروس</span><b>${av==null?'—':av+'%'}</b><span>آخر اختبار شامل</span><b>${ex?ex.pct+'%':'—'}</b><span>أسئلة للمراجعة</span><b>${w}</b></div><div class="bar"><i style="width:${av||0}%"></i></div></div>`}).join('')}</div>
+<h2>أضعف الدروس عندك</h2>${wk.length?`<div class="ls">${wk.map(x=>`<a href="#${lh(x.l.id)}"><span class="badge">${x.l.code}</span><span class="lt">${e(x.l.title)}</span><span class="chip ${x.p!=null&&x.p>=70?'ok':'no'}">${x.p!=null?x.p+'%':'—'}${x.w?' · '+x.w+' خطأ':''}</span></a>`).join('')}</div>`:'<div class="empty">اختبر بعض الدروس عشان تطلع لك نقاط ضعفك.</div>'}
+<h2>بطاقات المراجعة</h2><div class="card"><div class="kv"><span>بطاقات شفتها</span><b>${fs.seen} / ${fs.tot}</b><span>محفوظة (أسبوع فأكثر)</span><b>${fs.b[3]+fs.b[4]+fs.b[5]}</b><span>مستحقة اليوم</span><b>${fcDue(FCS)}</b></div></div>`;
+$('#main').innerHTML=h}
+/* ---------- reminder ---------- */
+function remind(){setHead('تذكير يومي','#tools');const t=G('nwo_rt','20:00');
+$('#main').innerHTML=`<h1>تذكير يومي</h1><p class="mu">التطبيق ما يقدر يرسل إشعارات لحاله بدون سيرفر، فنضيف التذكير في تقويم جوالك: ينزل ملف، تفتحه ويضيف موعد يومي ثابت مع تنبيه.</p><div class="card"><label class="fld"><span>وقت التذكير</span><input class="inp en" type="time" id="rt" value="${t}"></label><button class="btn p" data-act="ics" style="width:100%;margin-top:12px">${ic('bell',18)} أضف التذكير للتقويم</button><p class="mu" style="margin:10px 0 0">بعد التحميل: افتح الملف من الإشعار أو من «التنزيلات» واختر تطبيق التقويم (Google Calendar) ثم «حفظ». تقدر تحذفه من التقويم في أي وقت.</p></div>`}
+function icsMake(){const t=($('#rt')||{}).value||'20:00';S('nwo_rt',t);const d=TODAY().replace(/-/g,''),hm=t.replace(':','')+'00',url=PWA?location.origin+location.pathname:'';
+const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//NWO Study//AR','BEGIN:VEVENT','UID:nwo-daily-'+Date.now()+'@nwo','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z','DTSTART:'+d+'T'+hm,'DURATION:PT20M','RRULE:FREQ=DAILY','SUMMARY:مذاكرة NWO 📘','DESCRIPTION:وقت المذاكرة اليومية: بطاقات المراجعة أو اختبار درس.'+(url?' '+url:''),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:مذاكرة NWO','TRIGGER:PT0M','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+fileOut('NWO-reminder.ics',ics,'text/calendar');toast('تم تجهيز التذكير')}
+/* ---------- backup ---------- */
+function backup(){setHead('نسخة احتياطية','#tools');$('#main').innerHTML=`<h1>نسخة احتياطية</h1><p class="mu">تقدّمك محفوظ في هذا الجهاز بس. صدّر ملف وانقله لجهازك الثاني (واتساب أو إيميل) واستورده هناك.</p>
+<div class="card"><b>تصدير</b><p class="mu" style="margin:4px 0 10px">حالة الدروس، النتائج، الأخطاء، الملاحظات، تعديلات الإجابات، البطاقات والإعدادات.</p><button class="btn p" data-act="bkout" style="width:100%">${ic('save',18)} صدّر ملف النسخة</button></div>
+<div class="card" style="margin-top:12px"><b>استيراد</b><p class="mu" style="margin:4px 0 10px">بيستبدل التقدّم الموجود في هذا الجهاز بالملف.</p><label class="btn" style="width:100%">اختر ملف النسخة<input type="file" id="bkin" accept=".json,application/json" hidden></label></div>`}
+function bkOut(){const o={app:'nwo',v:1,at:new Date().toISOString(),data:{}};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('nwo_')&&k!=='nwo_tr')o.data[k]=localStorage.getItem(k)}fileOut('NWO-backup-'+TODAY()+'.json',JSON.stringify(o),'application/json')}
+function bkIn(f){const r=new FileReader();r.onload=()=>{try{const o=JSON.parse(r.result);if(!o||o.app!=='nwo'||typeof o.data!=='object')throw 0;const ks=Object.keys(o.data).filter(k=>k.startsWith('nwo_')&&typeof o.data[k]==='string');if(!ks.length)throw 0;ks.forEach(k=>{try{localStorage.setItem(k,o.data[k])}catch(x){}});toast('تم الاستيراد');setTimeout(()=>{location.hash='#home';location.reload()},700)}catch(x){toast('الملف غير صالح')}};r.readAsText(f)}
+/* ---------- challenge ---------- */
+let CHC=G('nwo_chc','ALL');
+function rng(s){return()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function chItems(c,seed){const its=[];ALL.forEach(l=>{if(c!=='ALL'&&l.course!==c)return;l.qs.forEach((q,i)=>{if(isQ(q)&&q.t!=='match'&&q.t!=='fill')its.push([l.id,i])})});const r=rng(seed);for(let i=its.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[its[i],its[j]]=[its[j],its[i]]}return its.slice(0,15)}
+function chal(){setHead('تحدّى زميلك','#tools');$('#main').innerHTML=`<h1>تحدّى زميلك</h1><p class="mu">يطلع لك 15 سؤال، وبعد ما تخلص ترسل الرابط لزميلك ويحل <b>نفس الأسئلة بنفس الترتيب</b>، وتقارنون النتيجة. لازم يكون عنده نفس التطبيق ونفس التحديث.</p><h3>اختر الكورس</h3>${segC('chc',CHC,true)}<button class="btn p" data-act="chgo" style="width:100%;margin-top:14px">${ic('play',18)} ابدأ التحدي</button>`}
+function chRun(c,seed){const it=chItems(c,seed);if(!it.length)return chal();Z={key:'ch-'+c+'-'+seed,title:'تحدّي '+(c==='ALL'?'كل الكورسات':c),items:it,i:0,ok:0,bad:0,wrong:[],last:null,back:'#ch',ch:{c,seed}};runView()}
+function chShare(){const z=Z;if(!z||!z.ch)return;const t=z.ok+z.bad,link=location.origin+location.pathname+'#chq-'+z.ch.c+'-'+z.ch.seed,msg=`تحدّيتك في NWO Study (${z.ch.c==='ALL'?'كل الكورسات':z.ch.c}) 💪\nجبت ${z.ok}/${t}\nحل نفس الأسئلة من هنا:\n${link}`;
+if(navigator.share)navigator.share({text:msg}).catch(()=>{});else{const a=document.createElement('a');a.href='https://wa.me/?text='+encodeURIComponent(msg);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()}}
+/* ---------- timed exams ---------- */
+function startExam(c){const it=examItems(c),tl=TIMED?it.length*72000:0;Z={key:'exam-'+c,title:c==='ALL'?'الاختبار الشامل لكل الكورسات':'اختبار شامل '+c,items:it,i:0,ok:0,bad:0,wrong:[],last:null,back:'#quiz',tl,dl:tl?Date.now()+tl:0};if(location.hash==='#run')runView();else location.hash='#run'}
+function tick(){const z=Z;if(!z||!z.dl||z.over)return;const el=$('#tmr'),r=Math.max(0,z.dl-Date.now()),m=Math.floor(r/60000),s=Math.floor(r%60000/1000);if(el){el.textContent=`⏱ ${m}:${String(s).padStart(2,'0')}`;el.classList.toggle('no',r<60000)}if(r<=0){z.over=true;const ans=z.i+(z.last?1:0),left=z.items.length-ans;z.bad+=left;z.timeout=left;z.items=z.items.slice(0,ans).concat(new Array(left).fill(null));z.i=z.items.length;if($('#qz'))zq()}}
+setInterval(tick,1000);
+
 /* ---------- router ---------- */
-function route(){const h=location.hash.replace('#','');const ln=hl(h);if(h!=='run'&&!ln)Z=null;if(!ln)cur=null;$('#arb').classList.toggle('on',AR);
-if(ln){lesson(ln.id,PEND_TAB);PEND_TAB=null}else if(h==='courses'||h.startsWith('courses-')){courses(h.slice(8));side()}else if(h==='quiz'){quizC();side()}else if(h==='run'){runView();side()}else if(h==='review'){Z=null;const it=shuffle(wrItems());if(!it.length){quizC();toast('ما عندك أسئلة خاطئة');side()}else{Z={key:'review',title:'مراجعة أخطائي',items:it,i:0,ok:0,bad:0,wrong:[],last:null,back:'#quiz'};runView();side()}}else if(h==='library'){library();side()}else if(h==='notes'){notes();side()}else if(h==='reset'){resetV();side()}else{home();side()}
-const t=ln?'courses':h.startsWith('courses')?'courses':(h==='run'||h==='review')?'quiz':(h||'home');document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.dataset.t===t));if(!ln&&!h.startsWith('courses-'))scrollTo(0,0);applyAR($('#main'))}
+function route(){const h=location.hash.replace('#','');const ln=hl(h);if(h!=='run'&&!ln&&!h.startsWith('chq-'))Z=null;if(!ln)cur=null;$('#arb').classList.toggle('on',AR);
+if(ln){lesson(ln.id,PEND_TAB);PEND_TAB=null}else if(h==='courses'||h.startsWith('courses-')){courses(h.slice(8));side()}else if(h==='quiz'){quizC();side()}else if(h==='run'){runView();side()}else if(h==='review'){Z=null;const it=shuffle(wrItems());if(!it.length){quizC();toast('ما عندك أسئلة خاطئة');side()}else{Z={key:'review',title:'مراجعة أخطائي',items:it,i:0,ok:0,bad:0,wrong:[],last:null,back:'#quiz'};runView();side()}}else if(h==='library'){library();side()}else if(h==='notes'){notes();setHead('ملاحظاتي','#tools');side()}else if(h==='tools'){tools();side()}else if(h==='fc'){fcHome();side()}else if(h==='fcr'){if(FQ)fcView(false);else fcHome();side()}else if(h==='gl'){gloss();side()}else if(h==='qr'){qrev();side()}else if(h==='sim'){simList();side()}else if(h.startsWith('sim-')){simStart(+h.slice(4));side()}else if(h==='guide'){guide();side()}else if(h==='calc'){calc();side()}else if(h==='stats'){stats();side()}else if(h==='remind'){remind();side()}else if(h==='backup'){backup();side()}else if(h==='ch'){chal();side()}else if(h.startsWith('chq-')){const m=h.match(/^chq-(ALL|NWO20\d)-(\d+)$/);if(m)chRun(m[1],+m[2]);else chal();side()}else if(h==='reset'){resetV();side()}else{home();side()}
+const TT=['tools','notes','fc','fcr','gl','qr','sim','guide','calc','stats','remind','backup','ch'];const t=ln?'courses':h.startsWith('courses')?'courses':(h==='run'||h==='review'||h.startsWith('chq-'))?'quiz':(TT.includes(h)||h.startsWith('sim-'))?'tools':(h||'home');document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.dataset.t===t));if(!ln&&!h.startsWith('courses-'))scrollTo(0,0);applyAR($('#main'))}
 let PEND_TAB=null;
 /* ---------- events ---------- */
 document.addEventListener('click',ev=>{const a=ev.target.closest('a[data-qz],a[data-tab]');if(a){PEND_TAB=a.dataset.qz?'qz':a.dataset.tab}
@@ -370,19 +658,34 @@ else if(act==='fs'){FS=Math.min(22,Math.max(13,FS+(+d.v)));S('nwo_fs',FS);applyF
 else if(act==='st'){ST[cur]=d.v;S('nwo_st',ST);lesson(cur,TAB);if(d.v==='done')toast('أحسنت! الدرس مكتمل')}
 else if(act==='tab'){TAB=d.v;tabRender();const t=$('#ltabs');if(t&&t.getBoundingClientRect().top<0)t.scrollIntoView()}
 else if(act==='qlesson'){const l=L[cur];startQuiz(l.id,'اختبار الدرس '+l.code,l.qs.map((q,i)=>[l.id,i]).filter(([,i])=>isQ(l.qs[i])),'#'+lh(l.id))}
-else if(act==='exam'){Z=null;const it=examItems(d.c);Z={key:'exam-'+d.c,title:'اختبار شامل '+d.c,items:it,i:0,ok:0,bad:0,wrong:[],last:null,back:'#quiz'};if(location.hash==='#run')runView();else location.hash='#run'}
+else if(act==='exam'){startExam(d.c)}
+else if(act==='timed'){TIMED=!TIMED;S('nwo_timed',TIMED);quizC()}
+else if(act==='fcs'){FCS=d.v;S('nwo_fcs',FCS);fcHome()}
+else if(act==='fcgo'){const q=fcBuild();if(!q.length){toast('ما فيه بطاقات مستحقة');fcHome();return}FQ={q,i:0,ok:0,n:q.length,again:0};if(location.hash!=='#fcr')location.hash='#fcr';else fcView(false)}
+else if(act==='fcflip'){fcView(true)}
+else if(act==='fcr'){fcRate(d.v==='1')}
+else if(act==='qrc'){QRC=d.v;S('nwo_qrc',QRC);qrev()}
+else if(act==='simgo'){simStart(+d.v)}
+else if(act==='simp'){simPick(+d.v)}
+else if(act==='ph'){PH=+d.v;$('#ph3').classList.toggle('on',PH===3);$('#ph1').classList.toggle('on',PH===1);calcRun()}
+else if(act==='ics'){icsMake()}
+else if(act==='bkout'){bkOut()}
+else if(act==='chc'){CHC=d.v;S('nwo_chc',CHC);chal()}
+else if(act==='chgo'){const seed=Math.floor(Math.random()*1e9);location.hash='#chq-'+CHC+'-'+seed}
+else if(act==='chshare'){chShare()}
 else if(act==='ans'){zc(v===true||v===false?v:+v)}
 else if(act==='check'){zc()}
 else if(act==='next'){Z.i++;zq();const q=$('#qz');if(q)q.scrollIntoView({block:'start'})}
-else if(act==='retry'){Z=Object.assign(Z,{items:Z.key.startsWith('exam-')?examItems(Z.key.slice(5)):Z.items,i:0,ok:0,bad:0,wrong:[],last:null});zq()}
-else if(act==='retryWrong'){Z=Object.assign(Z,{items:Z.wrong.slice(),i:0,ok:0,bad:0,wrong:[],last:null});zq()}
+else if(act==='retry'){if(Z.key.startsWith('exam-')){startExam(Z.key.slice(5));runView();return}Z=Object.assign(Z,{items:Z.ch?chItems(Z.ch.c,Z.ch.seed):Z.items,i:0,ok:0,bad:0,wrong:[],last:null,over:false,timeout:0});zq()}
+else if(act==='retryWrong'){Z=Object.assign(Z,{items:Z.wrong.slice(),i:0,ok:0,bad:0,wrong:[],last:null,dl:0,tl:0,over:false,timeout:0,ch:null,key:Z.key.startsWith('ch-')?'review':Z.key});zq()}
 else if(act==='pick'){setAns(d.l,+d.i,v===true||v===false?v:+v);afterEd(d.l,+d.i,d.p)}
 else if(act==='saveEd'){const q=L[d.l].qs[+d.i],x='#e'+d.p+d.i;setAns(d.l,+d.i,q.t==='fill'?$(x).value.trim():q.A.map((_,j)=>+$(x+'_'+j).value));afterEd(d.l,+d.i,d.p)}
 else if(act==='clrEd'){setAns(d.l,+d.i,undefined);afterEd(d.l,+d.i,d.p)}
 else if(act==='doReset'){ST={};NT={};QZ={};WR={};['nwo_st','nwo_nt','nwo_qz','nwo_wr'].forEach(k=>S(k,{}));location.hash='#home';toast('تم التصفير')}
 else if(act==='install'){if(deferredInstall)deferredInstall.prompt()}
 else if(act==='dl'){dlPdf(b)}});
-document.addEventListener('input',ev=>{const t=ev.target;if(t.dataset&&t.dataset.note){NT[t.dataset.note]=t.value;S('nwo_nt',NT)}else if(t.id==='q')srch(t.value)});
+document.addEventListener('input',ev=>{const t=ev.target;if(t.dataset&&t.dataset.note){NT[t.dataset.note]=t.value;S('nwo_nt',NT)}else if(t.id==='q')srch(t.value);else if(t.id==='glq')glFill(t.value);else if(t.id==='swc')swDecode(t.value);else if(t.closest&&t.closest('.cal'))calcRun()});
+document.addEventListener('change',ev=>{const t=ev.target;if(t.id==='bkin'&&t.files&&t.files[0])bkIn(t.files[0])});
 function setTheme(n){TH=n;S('nwo_th',n);const r=document.documentElement;if(n==='auto'){if(r.dataset.theme&&r.dataset.app)delete r.dataset.theme;delete r.dataset.app}else{r.dataset.theme=n;r.dataset.app='1'}}
 function applyFS(){document.documentElement.style.setProperty('--fs',FS+'px')}
 if(TH!=='auto')setTheme(TH);applyFS();
